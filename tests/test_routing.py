@@ -51,3 +51,24 @@ def test_bad_config_is_rejected_with_a_reason():
     raw = {"stops": [], "vehicle_types": [], "catalogue": {}, "depot": {"id": "D", "lat": 0, "lon": 0}}
     with pytest.raises(ConfigError, match="stop"):
         load_config(raw)
+
+
+def test_server_rejects_bad_input_without_planning():
+    import json
+    import threading
+    import urllib.error
+    import urllib.request
+    from functools import partial
+    from http.server import ThreadingHTTPServer
+
+    from loadwise.server import Handler
+
+    srv = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory="."))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    url = f"http://127.0.0.1:{srv.server_address[1]}/api/plan"
+    bad = {"config": {"stops": [], "vehicle_types": [], "catalogue": {}, "depot": {"id": "D", "lat": 0, "lon": 0}}}
+    req = urllib.request.Request(url, json.dumps(bad).encode(), {"Content-Type": "application/json"})
+    with pytest.raises(urllib.error.HTTPError) as e:
+        urllib.request.urlopen(req, timeout=10)
+    assert e.value.code == 400 and "stop" in json.loads(e.value.read())["error"]
+    srv.shutdown()
