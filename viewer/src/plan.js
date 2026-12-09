@@ -5,7 +5,9 @@
 export function buildTimeline(data) {
   const steps = [];
   for (const e of data.events) {
-    if (e.type === "announce" || (e.type === "swap" && e.taker)) steps.push({ kind: e.type, event: e });
+    if (e.type === "announce" || e.type === "retry" || (e.type === "swap" && e.taker)) {
+      steps.push({ kind: e.type, event: e });
+    }
   }
   const auctionEnd = steps.length;
   const segments = [{ label: "Auction", from: 0, to: auctionEnd }];
@@ -31,7 +33,7 @@ export function awardsAt(data, timeline, t) {
   const upto = Math.min(Math.floor(t), timeline.auctionEnd);
   for (let i = 0; i < upto; i++) {
     const e = timeline.steps[i].event;
-    if (e.type === "announce" && e.winner) held[e.winner].push(e.order);
+    if ((e.type === "announce" || e.type === "retry") && e.winner) held[e.winner].push(e.order);
     if (e.type === "swap") {
       held[e.taker] = held[e.taker].filter((o) => o !== e.gives_up);
       held[e.taker].push(e.order);
@@ -98,3 +100,9 @@ function oklchToHex(L, C, hDeg) {
 export const kg = (x) => `${Math.round(x).toLocaleString("en-GB")} kg`;
 export const m3 = (cm3) => `${(cm3 / 1e6).toFixed(1)} m³`;
 export const pct = (x) => `${Math.round(x * 100)}%`;
+
+export const money = (x, cur) => `${cur === "INR" ? "₹" : ""}${Math.round(x).toLocaleString("en-IN")}${cur && cur !== "INR" ? " " + cur : ""}`;
+export const hours = (h) => {
+  const m = Math.round(h * 60);
+  return `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, "0")}`;
+};

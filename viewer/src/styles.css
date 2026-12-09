@@ -264,3 +264,76 @@ input[type="range"]::-moz-range-thumb { width: 12px; height: 12px; border-radius
 @media (prefers-reduced-motion: reduce) {
   .bid, .bar i, .truck-row { transition: none; }
 }
+
+/* buttons */
+.btn {
+  padding: 6px 12px; border-radius: 3px; cursor: pointer;
+  background: var(--panel-2); border: 1px solid var(--rule-strong); color: var(--ink);
+  font: 500 13px var(--label); letter-spacing: 0.02em;
+}
+.btn:hover:not(:disabled) { border-color: var(--ink-3); }
+.btn:disabled { opacity: 0.55; cursor: default; }
+.btn.primary { background: var(--signal); color: var(--signal-ink); border-color: var(--signal); font-weight: 600; }
+.btn.primary:hover:not(:disabled) { background: #ffdd66; }
+.btn.ghost { background: transparent; }
+.top .btn { margin-left: 4px; }
+
+/* route map, inside the data plate */
+.routemap { margin: 12px 0 0; }
+.routemap figcaption { font-size: 12px; color: var(--ink-2); margin-bottom: 6px; }
+.routemap svg { width: 100%; height: auto; display: block; background: var(--panel-2); border: 1px solid var(--rule); border-radius: 3px; }
+.route-other { fill: none; stroke: var(--rule-strong); stroke-width: 1.2; }
+.route-mine { fill: none; stroke: var(--signal); stroke-width: 2; stroke-linejoin: round; }
+.stop-mine { stroke: var(--ground); stroke-width: 1.5; }
+.stop-num { font: 600 9.5px var(--ui); fill: #0b0f13; }
+.stop-other { fill: var(--ink-3); }
+.depot { fill: var(--ink); stroke: var(--ground); stroke-width: 1.5; }
+.note { color: var(--ink-2); margin: 0; font-size: 13px; }
+.stop-chip { background: var(--ink); }
+.compare thead th { font: 500 11px var(--label); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); }
+.compare thead th:not(:first-child) { text-align: right; }
+
+/* planning inputs drawer */
+.inputs {
+  position: fixed; top: 48px; right: 0; bottom: 64px; z-index: 30;
+  width: min(560px, 100vw);
+  overflow-y: auto;
+  background: var(--panel);
+  border-left: 1px solid var(--rule-strong);
+  box-shadow: -12px 0 32px rgba(0, 0, 0, 0.45);
+  padding: 16px 18px 20px;
+}
+.inputs header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.inputs fieldset { border: 0; border-top: 1px solid var(--rule); margin: 0; padding: 14px 0 6px; }
+.inputs fieldset:disabled { opacity: 0.6; }
+.inputs legend { font: 600 13px var(--label); color: var(--ink-2); padding: 0 8px 0 0; }
+.truck-grid { display: grid; gap: 10px; }
+.truck-edit {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px 10px;
+  padding: 10px 12px; background: var(--panel-2); border: 1px solid var(--rule); border-radius: 4px;
+}
+.truck-edit-head { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; }
+.truck-edit-head .code { font-size: 16px; }
+.inputs label { display: grid; gap: 3px; font-size: 12px; color: var(--ink-2); }
+.inputs input, .inputs select {
+  width: 100%; padding: 5px 7px; border-radius: 3px;
+  background: var(--ground); border: 1px solid var(--rule-strong); color: var(--ink);
+  font: 13px var(--ui); font-variant-numeric: tabular-nums;
+}
+.inputs select { width: auto; }
+.inputs input:invalid { border-color: var(--over); }
+.row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.hint { color: var(--ink-3); font-size: 12px; margin: 8px 0 0; }
+.error { color: var(--over); border: 1px solid var(--over); border-radius: 3px; padding: 8px 10px; margin: 12px 0 0; }
+.inputs footer { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+@media (max-width: 640px) {
+  .truck-edit { grid-template-columns: repeat(2, 1fr); }
+  .row3 { grid-template-columns: 1fr 1fr; }
+}
+.sku-table { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 8px; }
+.sku-table th { text-align: left; font-weight: 500; color: var(--ink-2); padding: 3px 4px; white-space: nowrap; }
+.sku-table thead th { font: 500 11px var(--label); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); }
+.sku-table td { padding: 3px 4px; }
+.sku-table input[type="number"] { width: 62px; }
+.sku-table input[type="checkbox"] { width: auto; accent-color: var(--signal); }
+.btn.small { padding: 3px 8px; font-size: 12px; }
