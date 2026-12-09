@@ -186,3 +186,32 @@ def greedy_assign_then_pack(sc: Scenario, rules: Rules | None = None) -> Outcome
         loads[n] = res.load
     assignment = {o.id: n for n, os in plan.items() for o in os}
     return Outcome("greedy", loads, assignment, left, [], time.perf_counter() - t0)
+
+
+def greedy_with_retry(sc: Scenario, rules: Rules | None = None) -> Outcome:
+    """Stronger baseline: the greedy plan, then each dropped order is tried
+    on every truck in turn with a real packing (first fit, no prices).
+    It has the feedback contract-net has, but not the bidding."""
+    rules = rules or Rules()
+    t0 = time.perf_counter()
+    base = greedy_assign_then_pack(sc, rules)
+    names = truck_names(sc.vehicles)
+    agents = {n: TruckAgent(n, v, rules, sc.seed) for n, v in zip(names, sc.vehicles)}
+    by_id = {o.id: o for o in sc.orders}
+    for oid, n in base.assignment.items():
+        agents[n].orders.append(by_id[oid])
+    for n, a in agents.items():
+        a.packing = PackResult(base.loads[n], {})
+    left = []
+    for oid in sorted(base.left, key=lambda i: -by_id[i].volume):
+        order = by_id[oid]
+        for a in agents.values():
+            bid, res = a.bid(order)
+            if bid.cost is not None:
+                a.award(order, res)
+                break
+        else:
+            left.append(oid)
+    assignment = {o.id: a.name for a in agents.values() for o in a.orders}
+    return Outcome("greedy+retry", {n: a.packing.load for n, a in agents.items()}, assignment,
+                   left, [], time.perf_counter() - t0)

@@ -3,7 +3,7 @@ from collections import Counter
 
 import pytest
 
-from loadwise.agents import contract_net, greedy_assign_then_pack
+from loadwise.agents import contract_net, greedy_assign_then_pack, greedy_with_retry
 from loadwise.constraints import check_load
 from loadwise.fleet import make_scenario
 from loadwise.model import Rules
@@ -14,7 +14,7 @@ SMALL = dict(fleet=("van", "van"), stops=5, fill=0.8)
 @pytest.fixture(scope="module", params=[1, 2])
 def outcomes(request):
     sc = make_scenario(request.param, **SMALL)
-    return sc, contract_net(sc), greedy_assign_then_pack(sc)
+    return sc, contract_net(sc), greedy_assign_then_pack(sc), greedy_with_retry(sc)
 
 
 def test_every_load_passes_the_checker(outcomes):
@@ -40,7 +40,7 @@ def test_orders_are_whole_and_on_one_truck(outcomes):
 
 
 def test_every_announcement_is_logged_with_one_bid_per_truck(outcomes):
-    sc, cn, _ = outcomes
+    sc, cn, *_ = outcomes
     announces = [e for e in cn.events if e["type"] == "announce"]
     assert len(announces) == len(sc.orders)
     for e in announces:
