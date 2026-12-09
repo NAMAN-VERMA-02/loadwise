@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 viewer/node_modules/
 viewer/dist/
+.claude/
