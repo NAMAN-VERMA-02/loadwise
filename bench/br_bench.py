@@ -111,7 +111,7 @@ def write_summary(rows, path: Path, per_class: int, wall: float) -> None:
         )
     lines += ["", f"Wall time: {wall / 60:.1f} min. Every load re-checked by "
               "loadwise.constraints.check_load (0 violations)."]
-    path.write_text("\n".join(lines) + "\n")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
