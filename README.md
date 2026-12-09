@@ -1,5 +1,7 @@
 # loadwise
 
+[![tests](https://github.com/NAMAN-VERMA-02/loadwise/actions/workflows/tests.yml/badge.svg)](https://github.com/NAMAN-VERMA-02/loadwise/actions/workflows/tests.yml)
+
 Multi-truck 3D load planning. Each truck is an agent that packs its own cargo
 space, plans its own route, and bids for customer orders against the other
 trucks (contract net). A bid is what the order would really cost that truck:
@@ -216,3 +218,7 @@ committed.
 - A. P. Davies and E. E. Bischoff (1999). Weight distribution considerations in container loading. *EJOR* 114(3), 509-527. Classes BR8-BR15, taken from https://github.com/kcliu2/CLP-Datasets (`BR/original`); its BR1 and BR7 files match OR-Library `thpack1` and `thpack7` number for number.
 - Published per-class results (H_BR, GA_GB, G_M, GRASP_P columns): F. Parreño, R. Alvarez-Valdes, J. F. Oliveira, J. M. Tamarit (2008). A maximal-space algorithm for the container loading problem. *INFORMS Journal on Computing* 20(3), 412-422; table copied from the technical report version, https://www.uv.es/sestio/TechRep/tr03-07.pdf. H_BR is Bischoff & Ratcliff (1995), GA_GB Gehring & Bortfeldt (1997), G_M Moura & Oliveira (2005), GRASP_P Parreño et al.
 - Which methods enforce box support: T. Fanslau and A. Bortfeldt (2010), A tree search algorithm for solving the container loading problem, *INFORMS Journal on Computing* 22(2), 222-235, Table 4 (column "C2 resp."); report version https://www.fernuni-hagen.de/wirtschaftswissenschaft/forschung/download/beitraege/db426.pdf
+
+## License
+
+MIT, see [LICENSE](LICENSE).
