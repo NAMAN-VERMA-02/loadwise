@@ -157,16 +157,16 @@ function FleetRail({ data, timeline, t, loaded, focus, onSelect }) {
         <p><b>{left.length}</b> of {data.orders.length} orders, {m3(left.reduce((s, o) => s + o.volume, 0))}</p>
       </div>
       <div className="compare">
-        <h3>Same day, three planners</h3>
+        <h3>Same day, three planners{data.config?.objective === "volume" ? ", most volume first" : ", most customers first"}</h3>
         <table>
-          <thead><tr><th scope="col">Method</th><th scope="col">Shipped</th><th scope="col">km</th><th scope="col">Cost</th></tr></thead>
+          <thead><tr><th scope="col">Method</th><th scope="col">Orders</th><th scope="col">Volume</th><th scope="col">km</th></tr></thead>
           <tbody>
             {Object.entries(cmp).map(([k, v]) => (
               <tr key={k} className={k === "contract-net" ? "is-ours" : ""}>
                 <th scope="row">{k}</th>
+                <td>{v.orders}/{data.orders.length}</td>
                 <td>{pct(v.volume)}</td>
                 <td>{Math.round(v.km)}</td>
-                <td>{money(v.cost, data.meta.currency)}</td>
               </tr>
             ))}
           </tbody>

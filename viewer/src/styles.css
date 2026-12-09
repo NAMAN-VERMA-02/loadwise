@@ -337,3 +337,12 @@ input[type="range"]::-moz-range-thumb { width: 12px; height: 12px; border-radius
 .sku-table input[type="number"] { width: 62px; }
 .sku-table input[type="checkbox"] { width: auto; accent-color: var(--signal); }
 .btn.small { padding: 3px 8px; font-size: 12px; }
+.goal { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.goal-opt {
+  display: flex !important; gap: 8px; align-items: flex-start; cursor: pointer;
+  padding: 10px 12px; background: var(--panel-2); border: 1px solid var(--rule); border-radius: 4px;
+}
+.goal-opt.is-on { border-color: var(--signal); }
+.goal-opt input { width: auto; margin-top: 3px; accent-color: var(--signal); }
+.goal-opt b { display: block; color: var(--ink); font-weight: 600; font-size: 13px; }
+.goal-opt small { display: block; color: var(--ink-2); font-size: 12px; margin-top: 2px; }

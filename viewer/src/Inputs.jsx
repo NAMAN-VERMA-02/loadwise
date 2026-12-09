@@ -101,6 +101,22 @@ export default function Inputs({ data, onClose, onPlanned }) {
         </header>
 
         <fieldset disabled={busy}>
+          <legend>Goal</legend>
+          <div className="goal" role="radiogroup" aria-label="What the plan maximises first">
+            {[
+              ["orders", "Serve the most customers", "Small orders are planned first, so more customers get their delivery."],
+              ["volume", "Ship the most volume", "Big orders are planned first, so the trucks carry the most cubic metres."],
+            ].map(([value, label, help]) => (
+              <label key={value} className={"goal-opt" + ((cfg.objective || "orders") === value ? " is-on" : "")}>
+                <input type="radio" name="objective" value={value} checked={(cfg.objective || "orders") === value}
+                  onChange={() => setCfg((c) => ({ ...c, objective: value }))} />
+                <span><b>{label}</b><small>{help}</small></span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset disabled={busy}>
           <legend>Fleet</legend>
           <div className="truck-grid">
             {cfg.vehicle_types.map((t, i) => (
