@@ -28,12 +28,12 @@ CATALOG = {
     "carton-m": (60, 40, 40, 12, False, True),
     "carton-l": (80, 60, 60, 20, False, True),
     "crate": (60, 40, 32, 15, False, True),
-    "roll": (120, 50, 50, 40, False, True),
+    "roll": (120, 50, 50, 25, False, True),
     "glassware": (60, 50, 50, 18, True, False),
     "tv": (120, 25, 80, 22, True, False),
-    "appliance": (70, 70, 90, 55, False, False),
-    "drum": (60, 60, 95, 180, False, False),
-    "half-pallet": (80, 60, 100, 150, False, False),
+    "appliance": (70, 70, 90, 35, False, False),
+    "drum": (60, 60, 95, 90, False, False),
+    "half-pallet": (80, 60, 100, 70, False, False),
 }
 
 
