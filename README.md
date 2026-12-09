@@ -62,7 +62,7 @@ flowchart LR
 - The cheapest bid wins and the winner keeps that packing and route, so an award never fails later.
 - Repair round, for orders nobody took: each truck retries with a deeper packing (12 passes instead of 3), then a truck may swap one of its smaller orders to another truck.
 
-**5. Inputs** ([loadwise/fleet.py](loadwise/fleet.py), [configs/demo_company.json](configs/demo_company.json)). One JSON file per company, validated on load with a reason for every rejection. Orders are either listed in the file or generated for a seed and a fill level.
+**5. Inputs** ([loadwise/fleet.py](loadwise/fleet.py), [configs/demo_company.json](configs/demo_company.json)). One JSON file per company, validated on load with a reason for every rejection. Orders are either listed in the file or generated for a seed and a fill level. `"objective"` picks what comes first: `"orders"` (serve the most customers; small orders planned first) or `"volume"` (ship the most cubic metres).
 
 **Axle model.** Payload weight `W` with its centre of gravity at `x` splits between the front axle (under the cab, ahead of the cargo box) and the rear axle like a beam on two supports: `rear = W·(x − x_front)/(x_rear − x_front)`, `front = W − rear`. Limits are payload allowances per axle, not legal gross axle weights. A box hanging behind the rear axle lightens the front axle, which the model handles (the check runs after every placement).
 
@@ -110,40 +110,45 @@ What this says:
 
 ### Fleet: contract net vs. greedy
 
-`python bench/fleet_bench.py` plans 10 generated days at two load levels for
-the demo company (a 7.2 m diesel box truck, a 6.2 m diesel rigid, a 4.2 m
-electric van, 12 customer stops). **greedy** assigns orders by volume and
-weight totals, then routes and packs, and drops what fails. **greedy+retry**
-then tries every dropped order on every truck with a real route and packing
-(feedback, but no prices). **contract-net** is the auction above.
+`python bench/fleet_bench.py --objective orders` (and `--objective volume`)
+plans 10 generated days at two load levels for the demo company (a 7.2 m
+diesel box truck, a 6.2 m diesel rigid, a 4.2 m electric van, 12 customer
+stops). **greedy** assigns orders by volume and weight totals, then routes and
+packs, and drops what fails. **greedy+retry** then tries every dropped order
+on every truck with a real route and packing (feedback, but no prices).
+**contract-net** is the auction above. All three consider orders in the same
+order, set by the company's objective, so the difference is the bidding.
 
-10 generated days per fill level (fill = order volume / fleet volume), demo company config. Means over days; money in INR at the config's rates.
-
-
+**Objective "orders": serve the most customers** (the demo default; small
+orders are planned first).
 
 | fill | method | volume shipped | orders shipped | km | INR per m³ shipped | km per m³ | packings | s/day | violations |
-
 |---|---|---|---|---|---|---|---|---|---|
+| 0.75 | greedy | 61.8% | 60.8% | 180 | 125 | 3.95 | 5 | 5 | 0 |
+| 0.75 | greedy+retry | 80.5% | 86.3% | 251 | 133 | 4.20 | 31 | 109 | 0 |
+| 0.75 | contract-net | 78.9% | 90.2% | 290 | 140 | 4.98 | 132 | 71 | 0 |
+| 0.90 | greedy | 51.1% | 55.0% | 207 | 140 | 4.66 | 6 | 4 | 0 |
+| 0.90 | greedy+retry | 64.7% | 76.4% | 259 | 143 | 4.53 | 41 | 103 | 0 |
+| 0.90 | contract-net | 66.5% | 82.9% | 305 | 144 | 5.18 | 181 | 69 | 0 |
 
+**Objective "volume": ship the most cubic metres** (big orders first).
+
+| fill | method | volume shipped | orders shipped | km | INR per m³ shipped | km per m³ | packings | s/day | violations |
+|---|---|---|---|---|---|---|---|---|---|
 | 0.75 | greedy | 52.4% | 59.0% | 171 | 134 | 4.39 | 5 | 4 | 0 |
-
 | 0.75 | greedy+retry | 84.8% | 82.5% | 248 | 119 | 3.93 | 38 | 74 | 0 |
-
 | 0.75 | contract-net | 86.9% | 74.2% | 250 | 122 | 3.88 | 127 | 122 | 0 |
-
 | 0.90 | greedy | 58.7% | 58.9% | 219 | 118 | 4.19 | 6 | 5 | 0 |
-
 | 0.90 | greedy+retry | 73.0% | 73.9% | 262 | 121 | 4.04 | 45 | 126 | 0 |
-
 | 0.90 | contract-net | 75.1% | 60.4% | 241 | 114 | 3.62 | 186 | 260 | 0 |
 
 What this says:
 
-- Contract net ships the most volume on both load levels (86.9% and 75.1%) and drives the fewest km per m³ shipped (3.88 and 3.62). On the busier days it is also cheapest per m³ (₹114 vs ₹121).
-- It ships **fewer orders** than greedy+retry (74% vs 83%, 60% vs 74%). Orders are auctioned biggest first, so big orders take the space and several small ones stay at the depot. For a company that counts missed customers rather than cubic metres, greedy+retry is the better choice today.
-- On lighter days the auction is myopic: each award is cheapest at that moment, which can cost more km over the whole day. On the 75% days it drives about as far as greedy+retry (250 vs 248 km); a single 50% day planned in the viewer drove 174 km vs 146 km.
-- It is the most expensive to compute: 127-186 packings per day against 38-45. The cheap pre-checks already answer many bids without packing; batching announcements would be the next saving.
-- Zero rule violations in all 60 plans, checked by the independent checker.
+- **Most customers served:** with the orders objective, contract net serves 90.2% and 82.9% of orders, against 86.3% and 76.4% for greedy+retry, about 4-6 more customers per 100. Under the volume objective it ships the most volume (86.9% and 75.1%) instead.
+- **The price is driving.** Serving more, smaller orders means more stops: 290 vs 251 km and 305 vs 259 km per day, and ₹140 vs ₹133 per m³ at the lighter load. Each award is cheapest at that moment, so over a whole day the auction can be myopic on distance.
+- Switching objective is a trade, not a free gain: going from volume to orders lifts contract net's orders served from 74% to 90% (75% load) while volume shipped falls from 87% to 79%.
+- It is the most expensive to compute: 130-190 packings per day against 30-45. The cheap pre-checks already answer many bids without packing; batching announcements would be the next saving.
+- Zero rule violations in all 120 plans, checked by the independent checker.
 
 ## The replay viewer
 
@@ -180,7 +185,7 @@ python bench/br_bench.py
 ```
 
 ```powershell
-python bench/fleet_bench.py
+python bench/fleet_bench.py --objective orders
 ```
 
 Python 3.12, standard library only for the solver (pytest for tests). The BR
