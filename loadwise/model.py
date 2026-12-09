@@ -66,10 +66,22 @@ class Vehicle:
     rear_axle_x: float | None = None
     front_axle_max: float = inf
     rear_axle_max: float = inf
+    # Driving model, used for routes. Energy is litres for diesel, kWh for
+    # electric: per km empty plus per tonne-km of load on board.
+    powertrain: str = "diesel"
+    speed_kmh: float = 40.0
+    energy_per_km: float = 0.0
+    energy_per_tonne_km: float = 0.0
+    energy_capacity: float = inf  # usable battery (kWh) or tank (L) per shift
+    max_shift_h: float = inf
 
     @property
     def volume(self) -> int:
         return self.L * self.W * self.H
+
+    @property
+    def energy_unit(self) -> str:
+        return "kWh" if self.powertrain == "electric" else "L"
 
     def axle_loads(self, weight: float, moment_x: float) -> tuple[float, float]:
         """Payload on (front, rear) axle for total weight and sum(w * x_cog)."""

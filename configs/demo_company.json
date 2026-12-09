@@ -1,0 +1,53 @@
+{
+  "company": "Demo distributor (synthetic data)",
+  "currency": "INR",
+  "note": "Illustrative numbers in the range of Indian city distribution in 2026, not any company's real data.",
+  "costs": {
+    "diesel_per_l": 92.0,
+    "electricity_per_kwh": 12.0,
+    "driver_per_h": 250.0,
+    "handling_s_per_box": 25,
+    "road_factor": 1.35
+  },
+  "depot": {"id": "DEPOT", "name": "Depot, Sahibabad", "lat": 28.6800, "lon": 77.3600},
+  "stops": [
+    {"id": "C01", "name": "Indirapuram", "lat": 28.6460, "lon": 77.3700, "service_min": 8},
+    {"id": "C02", "name": "Vaishali", "lat": 28.6450, "lon": 77.3390, "service_min": 8},
+    {"id": "C03", "name": "Noida Sector 18", "lat": 28.5700, "lon": 77.3260, "service_min": 10},
+    {"id": "C04", "name": "Noida Sector 62", "lat": 28.6270, "lon": 77.3720, "service_min": 8},
+    {"id": "C05", "name": "Raj Nagar", "lat": 28.6840, "lon": 77.4440, "service_min": 8},
+    {"id": "C06", "name": "Ghaziabad Kavi Nagar", "lat": 28.6700, "lon": 77.4580, "service_min": 8},
+    {"id": "C07", "name": "Laxmi Nagar", "lat": 28.6310, "lon": 77.2770, "service_min": 12},
+    {"id": "C08", "name": "Shahdara", "lat": 28.6730, "lon": 77.2890, "service_min": 10},
+    {"id": "C09", "name": "Greater Noida Alpha", "lat": 28.4740, "lon": 77.5040, "service_min": 10},
+    {"id": "C10", "name": "Crossings Republik", "lat": 28.6290, "lon": 77.4330, "service_min": 8},
+    {"id": "C11", "name": "Loni", "lat": 28.7520, "lon": 77.2860, "service_min": 10},
+    {"id": "C12", "name": "Mayur Vihar", "lat": 28.6060, "lon": 77.2940, "service_min": 10}
+  ],
+  "vehicle_types": [
+    {"name": "box", "count": 1, "L": 720, "W": 248, "H": 250, "max_weight": 6500,
+     "front_axle_x": -170, "rear_axle_x": 500, "front_axle_max": 2600, "rear_axle_max": 4800,
+     "powertrain": "diesel", "speed_kmh": 28, "energy_per_km": 0.20, "energy_per_tonne_km": 0.025,
+     "energy_capacity": 120, "max_shift_h": 10},
+    {"name": "rigid", "count": 1, "L": 620, "W": 245, "H": 240, "max_weight": 4000,
+     "front_axle_x": -150, "rear_axle_x": 420, "front_axle_max": 1700, "rear_axle_max": 3000,
+     "powertrain": "diesel", "speed_kmh": 30, "energy_per_km": 0.16, "energy_per_tonne_km": 0.022,
+     "energy_capacity": 90, "max_shift_h": 10},
+    {"name": "evan", "count": 1, "L": 420, "W": 200, "H": 190, "max_weight": 1200,
+     "front_axle_x": -110, "rear_axle_x": 270, "front_axle_max": 550, "rear_axle_max": 900,
+     "powertrain": "electric", "speed_kmh": 32, "energy_per_km": 0.22, "energy_per_tonne_km": 0.07,
+     "energy_capacity": 70, "max_shift_h": 9}
+  ],
+  "catalogue": {
+    "carton-m":    {"dims": [60, 40, 40],   "kg": 12, "fragile": false, "may_tip": true},
+    "carton-l":    {"dims": [80, 60, 60],   "kg": 20, "fragile": false, "may_tip": true},
+    "crate":       {"dims": [60, 40, 32],   "kg": 15, "fragile": false, "may_tip": true},
+    "roll":        {"dims": [120, 50, 50],  "kg": 25, "fragile": false, "may_tip": true},
+    "glassware":   {"dims": [60, 50, 50],   "kg": 18, "fragile": true,  "may_tip": false},
+    "tv":          {"dims": [120, 25, 80],  "kg": 22, "fragile": true,  "may_tip": false},
+    "appliance":   {"dims": [70, 70, 90],   "kg": 35, "fragile": false, "may_tip": false},
+    "drum":        {"dims": [60, 60, 95],   "kg": 90, "fragile": false, "may_tip": false},
+    "half-pallet": {"dims": [80, 60, 100],  "kg": 70, "fragile": false, "may_tip": false}
+  },
+  "orders": {"generate": {"seed": 1, "fill": 0.85}}
+}

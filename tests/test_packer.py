@@ -1,10 +1,12 @@
 """Packer output must always pass the independent checker, and the packer
 must actually use the room it has."""
+from dataclasses import replace
+
 import pytest
 
 from loadwise.br import parse
 from loadwise.constraints import check_load
-from loadwise.fleet import VEHICLES, make_scenario
+from loadwise.fleet import make_scenario
 from loadwise.model import BoxType, Rules, Vehicle
 from loadwise.packer import pack
 
@@ -14,12 +16,13 @@ def boxes_in(order_types):
 
 
 @pytest.mark.parametrize("seed", range(6))
-@pytest.mark.parametrize("truck", ["van", "rigid"])
+@pytest.mark.parametrize("truck", [1, 2])
 def test_generated_loads_pass_every_rule(seed, truck):
     sc = make_scenario(seed)
-    types = [t for o in sc.orders for t in o.types]
+    # give each order its own stop number so LIFO has something to enforce
+    types = [replace(t, stop=i % 6 + 1) for i, o in enumerate(sc.orders) for t in o.types]
     rules = Rules()
-    res = pack(VEHICLES[truck], types, rules, passes=3, seed=seed)
+    res = pack(sc.vehicles[truck], types, rules, passes=3, seed=seed)
     assert check_load(res.load, rules) == []
     assert res.load.boxes, "packed nothing"
     # every box is either loaded or reported as left over
