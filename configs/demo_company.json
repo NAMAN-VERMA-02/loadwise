@@ -1,6 +1,7 @@
 {
   "company": "Demo distributor (synthetic data)",
   "currency": "INR",
+  "objective": "orders",
   "note": "Illustrative numbers in the range of Indian city distribution in 2026, not any company's real data.",
   "costs": {
     "diesel_per_l": 92.0,

@@ -69,3 +69,22 @@ def test_routes_respect_battery_and_shift(outcomes):
 def test_cheap_checks_save_packings(outcomes):
     _, cn, *_ = outcomes
     assert cn.skipped > 0
+
+
+def test_orders_objective_auctions_small_orders_first():
+    sc = make_scenario(1, fill=0.8, config=SMALL)
+    assert sc.config.objective == "orders"
+    vols = [e["volume"] for e in contract_net(sc).events if e["type"] == "announce"]
+    assert vols == sorted(vols)
+
+
+def test_unknown_objective_is_rejected():
+    import json
+
+    import pytest
+
+    from loadwise.fleet import DEMO_CONFIG, ConfigError
+    raw = json.loads(DEMO_CONFIG.read_text())
+    raw["objective"] = "profit"
+    with pytest.raises(ConfigError, match="objective"):
+        load_config(raw)

@@ -65,6 +65,9 @@ class Config:
     vehicles: tuple[Vehicle, ...]  # one entry per physical truck
     catalogue: dict
     orders_spec: dict
+    # what the dispatcher maximises first: "orders" (customers served) or
+    # "volume" (cubic metres shipped)
+    objective: str = "orders"
 
     def price(self, vehicle: Vehicle) -> float:
         """Cost of one unit of energy (litre or kWh) for this vehicle."""
@@ -140,9 +143,12 @@ def _parse(raw: dict) -> Config:
     costs = {"diesel_per_l": 0.0, "electricity_per_kwh": 0.0, "driver_per_h": 0.0,
              "handling_s_per_box": 25, "road_factor": 1.3,
              **raw.get("costs", {})}
+    objective = raw.get("objective", "orders")
+    if objective not in ("orders", "volume"):
+        raise ConfigError('objective is "orders" or "volume"')
     return Config(str(raw.get("company", "")), str(raw.get("currency", "")), costs,
                   stop(raw["depot"]), stops, tuple(vehicles), catalogue,
-                  raw.get("orders", {"generate": {"seed": 1, "fill": 0.85}}))
+                  raw.get("orders", {"generate": {"seed": 1, "fill": 0.85}}), objective)
 
 
 def box_type(cfg: Config, order_id: str, stop_id: str, sku: str, count: int) -> BoxType:

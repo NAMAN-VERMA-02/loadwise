@@ -135,6 +135,13 @@ def _outcome(method, agents, left, events, t0, counter) -> Outcome:
                    time.perf_counter() - t0, counter.packings, counter.skipped)
 
 
+def _priority(sc: Scenario, order: Order) -> int:
+    """Order in which every planner considers orders. Objective "orders":
+    smallest first, so many customers fit before big orders take the space.
+    Objective "volume": biggest first."""
+    return order.volume if sc.config.objective == "orders" else -order.volume
+
+
 def contract_net(sc: Scenario, rules: Rules | None = None) -> Outcome:
     rules = rules or Rules()
     t0 = time.perf_counter()
@@ -143,7 +150,7 @@ def contract_net(sc: Scenario, rules: Rules | None = None) -> Outcome:
     events: list[dict] = []
     stuck: list[Order] = []
 
-    for order in sorted(sc.orders, key=lambda o: -o.volume):
+    for order in sorted(sc.orders, key=lambda o: _priority(sc, o)):
         bids = [a.bid(order) for a in agents]
         valid = [(b, plan, a) for (b, plan), a in zip(bids, agents) if b.cost is not None]
         winner = min(valid, key=lambda v: v[0].cost) if valid else None
@@ -170,7 +177,7 @@ def contract_net(sc: Scenario, rules: Rules | None = None) -> Outcome:
                            "volume": order.volume, "weight": order.weight,
                            "bids": [x.__dict__ for x, _ in bids], "winner": a.name})
             continue
-        swap = _find_swap(order, agents)
+        swap = _find_swap(order, agents, sc.config.objective)
         if swap:
             taker, taker_plan, victim, giver, giver_plan = swap
             taker.award(taker_plan)
@@ -186,10 +193,13 @@ def contract_net(sc: Scenario, rules: Rules | None = None) -> Outcome:
     return _outcome("contract-net", agents, [o.id for o in stuck], events, t0, counter)
 
 
-def _find_swap(order: Order, agents: list[TruckAgent]):
-    """A truck takes `order` and hands one smaller order to another truck."""
+def _find_swap(order: Order, agents: list[TruckAgent], objective: str = "volume"):
+    """A truck takes `order` and hands one of its orders to another truck.
+    Either way one more order ships; for the volume objective the order
+    handed over must also be smaller, so volume never drops."""
     for taker in agents:
-        victims = sorted((o for o in taker.orders if o.volume < order.volume), key=lambda o: o.volume)
+        victims = sorted((o for o in taker.orders if objective == "orders" or o.volume < order.volume),
+                         key=lambda o: o.volume)
         for victim in victims[:SWAP_TRIES]:
             rest = [o for o in taker.orders if o is not victim]
             taker_plan, _ = taker.try_plan(rest + [order])
@@ -215,7 +225,7 @@ def greedy_assign_then_pack(sc: Scenario, rules: Rules | None = None) -> Outcome
     agents = _agents(sc, rules, counter)
     plan: dict[str, list[Order]] = {a.name: [] for a in agents}
     left: list[str] = []
-    for order in sorted(sc.orders, key=lambda o: -o.volume):
+    for order in sorted(sc.orders, key=lambda o: _priority(sc, o)):
         for a in agents:
             vol = sum(o.volume for o in plan[a.name]) + order.volume
             kg = sum(o.weight for o in plan[a.name]) + order.weight
@@ -230,7 +240,7 @@ def greedy_assign_then_pack(sc: Scenario, rules: Rules | None = None) -> Outcome
         while orders:
             route = plan_route(a.vehicle, orders, a.net)
             if route.problem:
-                left.append(orders.pop().id)  # drop the last (smallest) assigned
+                left.append(orders.pop().id)  # drop the lowest-priority order
                 continue
             counter.packings += 1
             res = pack(a.vehicle, ranked_types(orders, route), rules, passes=BID_PASSES, seed=sc.seed)
@@ -259,7 +269,7 @@ def greedy_with_retry(sc: Scenario, rules: Rules | None = None) -> Outcome:
         if orders:
             a.award(Plan(orders, PackResult(base.loads[a.name], {}), base.routes[a.name]))
     left = []
-    for oid in sorted(base.left, key=lambda i: -by_id[i].volume):
+    for oid in sorted(base.left, key=lambda i: _priority(sc, by_id[i])):
         for a in agents:
             bid, plan = a.bid(by_id[oid], DEEP_PASSES)
             if bid.cost is not None:
