@@ -5,8 +5,8 @@
   "company": "Demo distributor (synthetic data)",
   "currency": "INR",
   "synthetic": true,
-  "seconds": 286.0,
-  "stops": 8
+  "seconds": 66.7,
+  "stops": 7
  },
  "depot": {
   "id": "DEPOT",
@@ -119,26 +119,22 @@
     "max_shift_h": 10
    },
    "unit": "L",
-   "utilization": 0.6845430107526882,
-   "weight": 3693.0,
-   "front_axle": 781.4029850746274,
-   "rear_axle": 2911.5970149253726,
+   "utilization": 0.6206989247311828,
+   "weight": 3618.0,
+   "front_axle": 1121.4925373134329,
+   "rear_axle": 2496.507462686567,
    "route": {
     "stops": [
-     "C08",
-     "C12",
-     "C03",
-     "C09",
-     "C06",
-     "C05",
      "C04",
-     "C01"
+     "C12",
+     "C09",
+     "C05"
     ],
-    "km": 107.63672876648768,
-    "drive_h": 3.844168884517417,
-    "work_h": 2.6444444444444444,
-    "energy": 26.3971802307636,
-    "cost": 4050.6939134707163
+    "km": 96.49402957316336,
+    "drive_h": 3.4462153418986916,
+    "work_h": 1.8361111111111112,
+    "energy": 23.04243638065111,
+    "cost": 3440.485760272353
    },
    "boxes": [
     {
@@ -148,8 +144,8 @@
      "l": 70,
      "w": 70,
      "h": 90,
-     "order": "o36",
-     "stop": 8,
+     "order": "o43",
+     "stop": 4,
      "fragile": false,
      "weight": 35.0,
      "sku": "appliance"
@@ -161,8 +157,8 @@
      "l": 70,
      "w": 70,
      "h": 90,
-     "order": "o36",
-     "stop": 8,
+     "order": "o43",
+     "stop": 4,
      "fragile": false,
      "weight": 35.0,
      "sku": "appliance"
@@ -174,8 +170,8 @@
      "l": 70,
      "w": 70,
      "h": 90,
-     "order": "o36",
-     "stop": 8,
+     "order": "o43",
+     "stop": 4,
      "fragile": false,
      "weight": 35.0,
      "sku": "appliance"
@@ -187,8 +183,21 @@
      "l": 70,
      "w": 70,
      "h": 90,
-     "order": "o36",
-     "stop": 8,
+     "order": "o43",
+     "stop": 4,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 280,
+     "y": 0,
+     "z": 0,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o43",
+     "stop": 4,
      "fragile": false,
      "weight": 35.0,
      "sku": "appliance"
@@ -196,350 +205,51 @@
     {
      "x": 0,
      "y": 70,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o06",
-     "stop": 7,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 70,
-     "y": 70,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o06",
-     "stop": 7,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 140,
-     "y": 70,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o06",
-     "stop": 7,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 210,
-     "y": 70,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o06",
-     "stop": 7,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 0,
-     "y": 140,
-     "z": 0,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 120,
-     "y": 140,
-     "z": 0,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 240,
-     "y": 140,
-     "z": 0,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 360,
-     "y": 140,
-     "z": 0,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 480,
-     "y": 140,
-     "z": 0,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 0,
-     "y": 190,
      "z": 0,
      "l": 60,
-     "w": 40,
-     "h": 32,
-     "order": "o06",
-     "stop": 7,
+     "w": 60,
+     "h": 95,
+     "order": "o32",
+     "stop": 4,
      "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
+     "weight": 90.0,
+     "sku": "drum"
     },
     {
      "x": 60,
-     "y": 190,
+     "y": 70,
      "z": 0,
      "l": 60,
-     "w": 40,
-     "h": 32,
-     "order": "o06",
-     "stop": 7,
+     "w": 60,
+     "h": 95,
+     "order": "o32",
+     "stop": 4,
      "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
+     "weight": 90.0,
+     "sku": "drum"
     },
     {
      "x": 120,
-     "y": 190,
+     "y": 70,
      "z": 0,
      "l": 60,
-     "w": 40,
-     "h": 32,
-     "order": "o06",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 180,
-     "y": 190,
-     "z": 0,
-     "l": 60,
-     "w": 40,
-     "h": 32,
-     "order": "o06",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 0,
-     "y": 190,
-     "z": 32,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o34",
-     "stop": 6,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 60,
-     "y": 190,
-     "z": 32,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o34",
-     "stop": 6,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 0,
-     "y": 140,
-     "z": 50,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 120,
-     "y": 140,
-     "z": 50,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 240,
-     "y": 140,
-     "z": 50,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 360,
-     "y": 140,
-     "z": 50,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 480,
-     "y": 140,
-     "z": 50,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 0,
-     "y": 0,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 70,
-     "y": 0,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 140,
-     "y": 0,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o23",
-     "stop": 7,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 0,
-     "y": 70,
-     "z": 90,
-     "l": 80,
      "w": 60,
-     "h": 100,
-     "order": "o34",
-     "stop": 6,
+     "h": 95,
+     "order": "o32",
+     "stop": 4,
      "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 80,
-     "y": 70,
-     "z": 90,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o34",
-     "stop": 6,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 160,
-     "y": 70,
-     "z": 90,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o34",
-     "stop": 6,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
+     "weight": 90.0,
+     "sku": "drum"
     },
     {
      "x": 0,
      "y": 130,
-     "z": 100,
+     "z": 0,
      "l": 40,
      "w": 60,
      "h": 40,
-     "order": "o20",
-     "stop": 5,
+     "order": "o32",
+     "stop": 4,
      "fragile": false,
      "weight": 12.0,
      "sku": "carton-m"
@@ -547,12 +257,12 @@
     {
      "x": 40,
      "y": 130,
-     "z": 100,
+     "z": 0,
      "l": 40,
      "w": 60,
      "h": 40,
-     "order": "o20",
-     "stop": 5,
+     "order": "o32",
+     "stop": 4,
      "fragile": false,
      "weight": 12.0,
      "sku": "carton-m"
@@ -560,12 +270,12 @@
     {
      "x": 80,
      "y": 130,
-     "z": 100,
+     "z": 0,
      "l": 40,
      "w": 60,
      "h": 40,
-     "order": "o20",
-     "stop": 5,
+     "order": "o32",
+     "stop": 4,
      "fragile": false,
      "weight": 12.0,
      "sku": "carton-m"
@@ -573,12 +283,12 @@
     {
      "x": 120,
      "y": 130,
-     "z": 100,
+     "z": 0,
      "l": 40,
      "w": 60,
      "h": 40,
-     "order": "o20",
-     "stop": 5,
+     "order": "o32",
+     "stop": 4,
      "fragile": false,
      "weight": 12.0,
      "sku": "carton-m"
@@ -586,228 +296,280 @@
     {
      "x": 160,
      "y": 130,
-     "z": 100,
+     "z": 0,
      "l": 40,
      "w": 60,
      "h": 40,
-     "order": "o20",
-     "stop": 5,
-     "fragile": false,
-     "weight": 12.0,
-     "sku": "carton-m"
-    },
-    {
-     "x": 0,
-     "y": 130,
-     "z": 140,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 0,
-     "y": 0,
-     "z": 180,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 0,
-     "y": 60,
-     "z": 190,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 50,
-     "y": 60,
-     "z": 190,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 100,
-     "y": 60,
-     "z": 190,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 150,
-     "y": 60,
-     "z": 190,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o20",
-     "stop": 5,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 50,
-     "y": 130,
-     "z": 140,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o19",
+     "order": "o32",
      "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 130,
-     "y": 130,
-     "z": 140,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o19",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 50,
-     "y": 0,
-     "z": 180,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 120,
-     "y": 190,
-     "z": 32,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 120,
-     "y": 190,
-     "z": 82,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o26",
-     "stop": 4,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 170,
-     "y": 0,
-     "z": 180,
-     "l": 40,
-     "w": 60,
-     "h": 40,
-     "order": "o27",
-     "stop": 3,
-     "fragile": false,
-     "weight": 12.0,
-     "sku": "carton-m"
-    },
-    {
-     "x": 180,
-     "y": 190,
-     "z": 82,
-     "l": 60,
-     "w": 40,
-     "h": 40,
-     "order": "o27",
-     "stop": 3,
-     "fragile": false,
-     "weight": 12.0,
-     "sku": "carton-m"
-    },
-    {
-     "x": 180,
-     "y": 190,
-     "z": 122,
-     "l": 60,
-     "w": 40,
-     "h": 40,
-     "order": "o27",
-     "stop": 3,
-     "fragile": false,
-     "weight": 12.0,
-     "sku": "carton-m"
-    },
-    {
-     "x": 180,
-     "y": 190,
-     "z": 162,
-     "l": 60,
-     "w": 40,
-     "h": 40,
-     "order": "o27",
-     "stop": 3,
-     "fragile": false,
-     "weight": 12.0,
-     "sku": "carton-m"
-    },
-    {
-     "x": 180,
-     "y": 190,
-     "z": 202,
-     "l": 60,
-     "w": 40,
-     "h": 40,
-     "order": "o27",
-     "stop": 3,
      "fragile": false,
      "weight": 12.0,
      "sku": "carton-m"
     },
     {
      "x": 200,
+     "y": 130,
+     "z": 0,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o32",
+     "stop": 4,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 0,
+     "y": 190,
+     "z": 0,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o32",
+     "stop": 4,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 60,
+     "y": 190,
+     "z": 0,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o32",
+     "stop": 4,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 120,
+     "y": 190,
+     "z": 0,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o32",
+     "stop": 4,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 180,
+     "y": 190,
+     "z": 0,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o32",
+     "stop": 4,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 0,
+     "y": 130,
+     "z": 40,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o05",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 0,
+     "y": 130,
+     "z": 140,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o05",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 80,
+     "y": 130,
+     "z": 40,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o05",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 80,
+     "y": 130,
+     "z": 140,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o05",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 160,
+     "y": 130,
+     "z": 40,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o05",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 160,
+     "y": 130,
+     "z": 140,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o05",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 90,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 60,
+     "y": 0,
+     "z": 90,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 120,
+     "y": 0,
+     "z": 90,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 180,
+     "y": 0,
+     "z": 90,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 240,
+     "y": 0,
+     "z": 90,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 300,
+     "y": 0,
+     "z": 90,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 0,
      "y": 60,
-     "z": 190,
+     "z": 95,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 0,
+     "y": 60,
+     "z": 145,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o26",
+     "stop": 3,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 185,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o26",
+     "stop": 3,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 0,
+     "y": 60,
+     "z": 195,
      "l": 40,
      "w": 60,
      "h": 32,
@@ -818,386 +580,217 @@
      "sku": "crate"
     },
     {
-     "x": 210,
-     "y": 0,
-     "z": 90,
-     "l": 80,
-     "w": 60,
-     "h": 60,
-     "order": "o27",
-     "stop": 3,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 210,
-     "y": 0,
-     "z": 150,
-     "l": 80,
-     "w": 60,
-     "h": 60,
-     "order": "o27",
-     "stop": 3,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 210,
-     "y": 130,
-     "z": 100,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 270,
-     "y": 130,
-     "z": 100,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 330,
-     "y": 130,
-     "z": 100,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 390,
-     "y": 130,
-     "z": 100,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 450,
-     "y": 130,
-     "z": 100,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 510,
-     "y": 130,
-     "z": 100,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o26",
-     "stop": 4,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 210,
-     "y": 120,
-     "z": 195,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o10",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 260,
-     "y": 120,
-     "z": 195,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o10",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 310,
-     "y": 120,
-     "z": 195,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o10",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 360,
-     "y": 120,
-     "z": 195,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o10",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 410,
-     "y": 120,
-     "z": 195,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o10",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 460,
-     "y": 120,
-     "z": 195,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o10",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 240,
-     "y": 190,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o15",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 300,
-     "y": 190,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o15",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 360,
-     "y": 190,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o15",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 420,
-     "y": 190,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o15",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 480,
-     "y": 190,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o15",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 540,
-     "y": 190,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o15",
-     "stop": 2,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 280,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o43",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 350,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o43",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 420,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o43",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 490,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o43",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 560,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o43",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 280,
-     "y": 70,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o19",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 360,
-     "y": 70,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o19",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 440,
-     "y": 70,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o19",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 280,
+     "x": 40,
      "y": 60,
-     "z": 100,
+     "z": 195,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o15",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 50,
+     "y": 0,
+     "z": 185,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o15",
+     "stop": 2,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 90,
+     "y": 60,
+     "z": 195,
+     "l": 32,
+     "w": 60,
+     "h": 40,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 120,
+     "y": 60,
+     "z": 95,
      "l": 60,
      "w": 60,
      "h": 80,
-     "order": "o27",
-     "stop": 3,
+     "order": "o15",
+     "stop": 2,
      "fragile": false,
      "weight": 20.0,
      "sku": "carton-l"
     },
     {
-     "x": 280,
+     "x": 122,
      "y": 60,
-     "z": 180,
+     "z": 175,
+     "l": 60,
+     "w": 32,
+     "h": 40,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 122,
+     "y": 92,
+     "z": 175,
+     "l": 60,
+     "w": 32,
+     "h": 40,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 122,
+     "y": 60,
+     "z": 215,
+     "l": 40,
+     "w": 60,
+     "h": 32,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 130,
+     "y": 0,
+     "z": 185,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o15",
+     "stop": 2,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 210,
+     "y": 0,
+     "z": 185,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o15",
+     "stop": 2,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 290,
+     "y": 0,
+     "z": 185,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o15",
+     "stop": 2,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 180,
+     "y": 70,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o21",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 260,
+     "y": 70,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o21",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 340,
+     "y": 70,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o21",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 420,
+     "y": 70,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o21",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 500,
+     "y": 70,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o21",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 580,
+     "y": 70,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o21",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 180,
+     "y": 60,
+     "z": 100,
      "l": 80,
      "w": 60,
      "h": 60,
@@ -1208,22 +801,9 @@
      "sku": "carton-l"
     },
     {
-     "x": 290,
-     "y": 0,
-     "z": 90,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o27",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 290,
-     "y": 0,
-     "z": 190,
+     "x": 260,
+     "y": 60,
+     "z": 100,
      "l": 80,
      "w": 60,
      "h": 60,
@@ -1237,9 +817,9 @@
      "x": 340,
      "y": 60,
      "z": 100,
-     "l": 60,
+     "l": 80,
      "w": 60,
-     "h": 80,
+     "h": 60,
      "order": "o10",
      "stop": 2,
      "fragile": false,
@@ -1247,59 +827,7 @@
      "sku": "carton-l"
     },
     {
-     "x": 370,
-     "y": 0,
-     "z": 90,
-     "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o15",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 370,
-     "y": 0,
-     "z": 170,
-     "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o15",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 430,
-     "y": 0,
-     "z": 90,
-     "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o15",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 430,
-     "y": 0,
-     "z": 170,
-     "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o15",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 400,
+     "x": 420,
      "y": 60,
      "z": 100,
      "l": 80,
@@ -1312,91 +840,13 @@
      "sku": "carton-l"
     },
     {
-     "x": 400,
-     "y": 60,
-     "z": 160,
-     "l": 80,
-     "w": 60,
-     "h": 60,
-     "order": "o10",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 490,
-     "y": 0,
-     "z": 90,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o42",
-     "stop": 2,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 570,
-     "y": 0,
-     "z": 90,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o42",
-     "stop": 2,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 490,
-     "y": 0,
-     "z": 190,
-     "l": 60,
-     "w": 80,
-     "h": 60,
-     "order": "o10",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 520,
-     "y": 70,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o42",
-     "stop": 2,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 600,
-     "y": 70,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o42",
-     "stop": 2,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 520,
+     "x": 500,
      "y": 60,
      "z": 100,
-     "l": 60,
+     "l": 80,
      "w": 60,
-     "h": 80,
-     "order": "o15",
+     "h": 60,
+     "order": "o10",
      "stop": 2,
      "fragile": false,
      "weight": 20.0,
@@ -1406,6 +856,370 @@
      "x": 580,
      "y": 60,
      "z": 100,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o10",
+     "stop": 2,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 182,
+     "y": 60,
+     "z": 160,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 252,
+     "y": 60,
+     "z": 160,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 322,
+     "y": 60,
+     "z": 160,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 392,
+     "y": 60,
+     "z": 160,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o06",
+     "stop": 1,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 240,
+     "y": 130,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o19",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 300,
+     "y": 130,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o19",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 360,
+     "y": 130,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o19",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 420,
+     "y": 130,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o19",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 480,
+     "y": 130,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o19",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 240,
+     "y": 120,
+     "z": 100,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o10",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 240,
+     "y": 170,
+     "z": 100,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o10",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 300,
+     "y": 120,
+     "z": 100,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o10",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 300,
+     "y": 170,
+     "z": 100,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o10",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 360,
+     "y": 120,
+     "z": 100,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o10",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 360,
+     "y": 170,
+     "z": 100,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o10",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 360,
+     "y": 0,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o42",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 440,
+     "y": 0,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o42",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 520,
+     "y": 0,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o42",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 600,
+     "y": 0,
+     "z": 0,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o42",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 360,
+     "y": 0,
+     "z": 100,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o15",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 410,
+     "y": 0,
+     "z": 100,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o15",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 460,
+     "y": 0,
+     "z": 100,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o15",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 510,
+     "y": 0,
+     "z": 100,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o15",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 560,
+     "y": 0,
+     "z": 100,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o15",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 420,
+     "y": 120,
+     "z": 100,
+     "l": 50,
+     "w": 120,
+     "h": 50,
+     "order": "o23",
+     "stop": 1,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 420,
+     "y": 130,
+     "z": 150,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o23",
+     "stop": 1,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 470,
+     "y": 120,
+     "z": 100,
+     "l": 50,
+     "w": 120,
+     "h": 50,
+     "order": "o23",
+     "stop": 1,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 540,
+     "y": 130,
+     "z": 0,
      "l": 60,
      "w": 80,
      "h": 100,
@@ -1416,82 +1230,69 @@
      "sku": "half-pallet"
     },
     {
-     "x": 600,
-     "y": 140,
-     "z": 0,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o13",
-     "stop": 1,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 600,
-     "y": 140,
+     "x": 540,
+     "y": 130,
      "z": 100,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o13",
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o23",
      "stop": 1,
      "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
+     "weight": 35.0,
+     "sku": "appliance"
     },
     {
-     "x": 660,
-     "y": 140,
+     "x": 600,
+     "y": 130,
      "z": 0,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o13",
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o23",
      "stop": 1,
      "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
+     "weight": 25.0,
+     "sku": "roll"
     },
     {
-     "x": 660,
-     "y": 140,
+     "x": 600,
+     "y": 130,
+     "z": 50,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o23",
+     "stop": 1,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 600,
+     "y": 180,
+     "z": 0,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o23",
+     "stop": 1,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 610,
+     "y": 120,
      "z": 100,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o13",
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o23",
      "stop": 1,
      "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 650,
-     "y": 0,
-     "z": 0,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o29",
-     "stop": 1,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 650,
-     "y": 0,
-     "z": 95,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o29",
-     "stop": 1,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
+     "weight": 35.0,
+     "sku": "appliance"
     }
    ]
   },
@@ -1512,25 +1313,25 @@
     "max_shift_h": 10
    },
    "unit": "L",
-   "utilization": 0.7120967741935483,
-   "weight": 3023.0,
-   "front_axle": 713.5859649122808,
-   "rear_axle": 2309.414035087719,
+   "utilization": 0.5997366688610928,
+   "weight": 2421.0,
+   "front_axle": 527.7403508771929,
+   "rear_axle": 1893.259649122807,
    "route": {
     "stops": [
      "C11",
-     "C07",
-     "C12",
+     "C08",
      "C03",
-     "C09",
-     "C04",
-     "C01"
+     "C02",
+     "C01",
+     "C10",
+     "C05"
     ],
-    "km": 108.47908856119383,
-    "drive_h": 3.615969618706461,
-    "work_h": 2.341666666666667,
-    "energy": 21.21298248736344,
-    "cost": 3441.0034601807183
+    "km": 86.24787926954278,
+    "drive_h": 2.8749293089847594,
+    "work_h": 2.2,
+    "energy": 16.394867622049198,
+    "cost": 2777.060148474716
    },
    "boxes": [
     {
@@ -1538,1131 +1339,1092 @@
      "y": 0,
      "z": 0,
      "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o09",
+     "w": 80,
+     "h": 100,
+     "order": "o34",
      "stop": 7,
      "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "weight": 70.0,
+     "sku": "half-pallet"
     },
     {
      "x": 0,
-     "y": 60,
+     "y": 80,
      "z": 0,
      "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o09",
+     "w": 80,
+     "h": 100,
+     "order": "o34",
      "stop": 7,
      "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o34",
+     "stop": 7,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
     },
     {
      "x": 0,
      "y": 0,
-     "z": 80,
-     "l": 60,
+     "z": 100,
+     "l": 50,
      "w": 60,
-     "h": 80,
-     "order": "o09",
+     "h": 50,
+     "order": "o34",
      "stop": 7,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
     },
     {
      "x": 0,
      "y": 60,
-     "z": 80,
-     "l": 60,
+     "z": 100,
+     "l": 50,
      "w": 60,
-     "h": 80,
-     "order": "o09",
+     "h": 50,
+     "order": "o34",
      "stop": 7,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
     },
     {
      "x": 0,
+     "y": 120,
+     "z": 100,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o12",
+     "stop": 6,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 0,
+     "y": 120,
+     "z": 200,
+     "l": 60,
+     "w": 40,
+     "h": 40,
+     "order": "o17",
+     "stop": 5,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "z": 200,
+     "l": 60,
+     "w": 40,
+     "h": 40,
+     "order": "o17",
+     "stop": 5,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 0,
+     "y": 200,
+     "z": 100,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 200,
+     "z": 160,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 32,
+     "y": 200,
+     "z": 100,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 32,
+     "y": 200,
+     "z": 160,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 60,
      "y": 0,
-     "z": 160,
-     "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o09",
-     "stop": 7,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 0,
-     "y": 60,
-     "z": 160,
-     "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o09",
-     "stop": 7,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 0,
-     "y": 120,
-     "z": 0,
-     "l": 50,
-     "w": 50,
-     "h": 120,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 0,
-     "y": 170,
-     "z": 0,
-     "l": 50,
-     "w": 50,
-     "h": 120,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 0,
-     "y": 120,
-     "z": 120,
-     "l": 50,
-     "w": 50,
-     "h": 120,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 0,
-     "y": 170,
-     "z": 120,
-     "l": 50,
-     "w": 50,
-     "h": 120,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 0,
-     "y": 220,
      "z": 0,
      "l": 120,
      "w": 25,
      "h": 80,
-     "order": "o09",
-     "stop": 7,
+     "order": "o12",
+     "stop": 6,
      "fragile": true,
      "weight": 22.0,
      "sku": "tv"
     },
     {
-     "x": 120,
-     "y": 220,
+     "x": 60,
+     "y": 25,
      "z": 0,
      "l": 120,
      "w": 25,
      "h": 80,
-     "order": "o09",
-     "stop": 7,
+     "order": "o12",
+     "stop": 6,
      "fragile": true,
      "weight": 22.0,
      "sku": "tv"
     },
     {
-     "x": 50,
-     "y": 120,
+     "x": 60,
+     "y": 50,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o12",
+     "stop": 6,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 60,
+     "y": 75,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o12",
+     "stop": 6,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 60,
+     "y": 100,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o12",
+     "stop": 6,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 60,
+     "y": 125,
+     "z": 0,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o36",
+     "stop": 5,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 130,
+     "y": 125,
+     "z": 0,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o36",
+     "stop": 5,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 200,
+     "y": 125,
+     "z": 0,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o36",
+     "stop": 5,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 270,
+     "y": 125,
+     "z": 0,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o36",
+     "stop": 5,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 60,
+     "y": 125,
+     "z": 90,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o09",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 60,
+     "y": 125,
+     "z": 150,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o09",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 140,
+     "y": 125,
+     "z": 90,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o09",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 140,
+     "y": 125,
+     "z": 150,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o09",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 220,
+     "y": 125,
+     "z": 90,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o09",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 220,
+     "y": 125,
+     "z": 150,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o09",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 60,
+     "y": 195,
+     "z": 0,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 180,
+     "y": 195,
+     "z": 0,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 300,
+     "y": 195,
+     "z": 0,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 420,
+     "y": 195,
+     "z": 0,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 60,
+     "y": 195,
+     "z": 50,
+     "l": 120,
+     "w": 50,
+     "h": 50,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 64,
+     "y": 185,
+     "z": 100,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o41",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 64,
+     "y": 185,
+     "z": 160,
+     "l": 80,
+     "w": 60,
+     "h": 60,
+     "order": "o41",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 144,
+     "y": 185,
+     "z": 100,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o17",
+     "stop": 5,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 144,
+     "y": 185,
+     "z": 140,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o17",
+     "stop": 5,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 144,
+     "y": 185,
+     "z": 180,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o17",
+     "stop": 5,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 180,
+     "y": 0,
      "z": 0,
      "l": 60,
      "w": 80,
      "h": 60,
      "order": "o44",
-     "stop": 7,
+     "stop": 5,
      "fragile": false,
      "weight": 20.0,
      "sku": "carton-l"
     },
     {
-     "x": 50,
-     "y": 120,
+     "x": 240,
+     "y": 0,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 300,
+     "y": 0,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 360,
+     "y": 0,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 420,
+     "y": 0,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 180,
+     "y": 0,
      "z": 60,
      "l": 60,
      "w": 80,
-     "h": 60,
-     "order": "o44",
-     "stop": 7,
+     "h": 100,
+     "order": "o17",
+     "stop": 5,
      "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "weight": 70.0,
+     "sku": "half-pallet"
     },
     {
-     "x": 50,
-     "y": 120,
-     "z": 120,
+     "x": 240,
+     "y": 0,
+     "z": 60,
      "l": 60,
      "w": 80,
-     "h": 60,
-     "order": "o44",
-     "stop": 7,
+     "h": 100,
+     "order": "o17",
+     "stop": 5,
      "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "weight": 70.0,
+     "sku": "half-pallet"
     },
     {
-     "x": 50,
-     "y": 120,
-     "z": 180,
-     "l": 60,
-     "w": 80,
-     "h": 60,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 60,
-     "y": 0,
-     "z": 0,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 60,
-     "y": 0,
-     "z": 40,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 60,
-     "y": 0,
-     "z": 80,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 60,
-     "y": 0,
-     "z": 120,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 60,
+     "x": 180,
      "y": 0,
      "z": 160,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 60,
-     "y": 0,
-     "z": 200,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 60,
-     "y": 60,
-     "z": 0,
-     "l": 50,
-     "w": 50,
-     "h": 120,
-     "order": "o44",
-     "stop": 7,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 60,
-     "y": 60,
-     "z": 120,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o04",
-     "stop": 6,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 92,
-     "y": 0,
-     "z": 0,
      "l": 60,
-     "w": 60,
-     "h": 80,
-     "order": "o44",
-     "stop": 7,
+     "w": 80,
+     "h": 60,
+     "order": "o41",
+     "stop": 5,
      "fragile": false,
      "weight": 20.0,
      "sku": "carton-l"
     },
     {
-     "x": 92,
-     "y": 0,
-     "z": 80,
+     "x": 180,
+     "y": 80,
+     "z": 0,
      "l": 60,
-     "w": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 240,
+     "y": 80,
+     "z": 0,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o44",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 180,
+     "y": 80,
+     "z": 32,
+     "l": 120,
+     "w": 25,
      "h": 80,
-     "order": "o04",
-     "stop": 6,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 92,
-     "y": 0,
-     "z": 160,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o07",
+     "order": "o41",
      "stop": 5,
      "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 110,
-     "y": 60,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o04",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 110,
-     "y": 130,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o04",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 110,
-     "y": 60,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o04",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 110,
-     "y": 130,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o04",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 110,
-     "y": 60,
-     "z": 180,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o07",
-     "stop": 5,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 110,
-     "y": 120,
-     "z": 180,
-     "l": 32,
-     "w": 40,
-     "h": 60,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 110,
-     "y": 160,
-     "z": 180,
-     "l": 32,
-     "w": 40,
-     "h": 60,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 142,
-     "y": 120,
-     "z": 180,
-     "l": 32,
-     "w": 40,
-     "h": 60,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 142,
-     "y": 160,
-     "z": 180,
-     "l": 32,
-     "w": 40,
-     "h": 60,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 152,
-     "y": 0,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o05",
-     "stop": 5,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 232,
-     "y": 0,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o05",
-     "stop": 5,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 312,
-     "y": 0,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o05",
-     "stop": 5,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 392,
-     "y": 0,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o05",
-     "stop": 5,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 472,
-     "y": 0,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o05",
-     "stop": 5,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 152,
-     "y": 0,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o05",
-     "stop": 5,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 152,
-     "y": 0,
-     "z": 200,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 180,
-     "y": 60,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o04",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 180,
-     "y": 130,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o04",
-     "stop": 6,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 180,
-     "y": 60,
-     "z": 90,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 180,
-     "y": 140,
-     "z": 90,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 180,
-     "y": 60,
-     "z": 190,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o16",
-     "stop": 4,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 180,
-     "y": 120,
-     "z": 190,
-     "l": 60,
-     "w": 32,
-     "h": 40,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 180,
-     "y": 152,
-     "z": 190,
-     "l": 60,
-     "w": 32,
-     "h": 40,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 180,
-     "y": 184,
-     "z": 190,
-     "l": 60,
-     "w": 32,
-     "h": 40,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
+     "weight": 22.0,
+     "sku": "tv"
     },
     {
      "x": 184,
-     "y": 0,
-     "z": 200,
-     "l": 32,
-     "w": 60,
-     "h": 40,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 232,
-     "y": 0,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 312,
-     "y": 0,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 392,
-     "y": 0,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 472,
-     "y": 0,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o16",
-     "stop": 4,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 232,
-     "y": 0,
-     "z": 200,
-     "l": 60,
-     "w": 32,
-     "h": 40,
-     "order": "o02",
-     "stop": 1,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 292,
-     "y": 0,
-     "z": 200,
-     "l": 60,
-     "w": 32,
-     "h": 40,
-     "order": "o02",
-     "stop": 1,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 352,
-     "y": 0,
-     "z": 200,
-     "l": 60,
-     "w": 32,
-     "h": 40,
-     "order": "o02",
-     "stop": 1,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 412,
-     "y": 0,
-     "z": 200,
-     "l": 60,
-     "w": 32,
-     "h": 40,
-     "order": "o02",
-     "stop": 1,
-     "fragile": false,
-     "weight": 15.0,
-     "sku": "crate"
-    },
-    {
-     "x": 250,
-     "y": 60,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 250,
-     "y": 120,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 250,
-     "y": 180,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 250,
-     "y": 60,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 250,
-     "y": 120,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 250,
-     "y": 180,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o38",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 330,
-     "y": 60,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o21",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 330,
-     "y": 120,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o21",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 330,
-     "y": 180,
-     "z": 0,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o21",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 330,
-     "y": 60,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o21",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 330,
-     "y": 120,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o21",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 330,
-     "y": 180,
-     "z": 100,
-     "l": 80,
-     "w": 60,
-     "h": 100,
-     "order": "o21",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 410,
-     "y": 60,
-     "z": 0,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o38",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 460,
-     "y": 60,
-     "z": 0,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o38",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 510,
-     "y": 60,
-     "z": 0,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o38",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 560,
-     "y": 60,
-     "z": 0,
-     "l": 50,
-     "w": 60,
-     "h": 50,
-     "order": "o38",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 410,
-     "y": 120,
-     "z": 0,
-     "l": 50,
-     "w": 120,
-     "h": 50,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 460,
-     "y": 120,
-     "z": 0,
-     "l": 50,
-     "w": 120,
-     "h": 50,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 510,
-     "y": 120,
-     "z": 0,
-     "l": 50,
-     "w": 120,
-     "h": 50,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 560,
-     "y": 120,
-     "z": 0,
-     "l": 50,
-     "w": 120,
-     "h": 50,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 410,
-     "y": 120,
+     "y": 195,
      "z": 50,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 480,
-     "y": 120,
-     "z": 50,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 550,
-     "y": 120,
-     "z": 50,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 410,
-     "y": 120,
-     "z": 140,
      "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 410,
-     "y": 120,
-     "z": 190,
-     "l": 120,
-     "w": 50,
-     "h": 50,
-     "order": "o03",
-     "stop": 2,
-     "fragile": false,
-     "weight": 25.0,
-     "sku": "roll"
-    },
-    {
-     "x": 552,
-     "y": 0,
-     "z": 0,
-     "l": 60,
-     "w": 60,
+     "w": 25,
      "h": 80,
-     "order": "o02",
-     "stop": 1,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "order": "o41",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
     },
     {
-     "x": 552,
+     "x": 184,
+     "y": 220,
+     "z": 50,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o41",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 240,
      "y": 0,
-     "z": 80,
+     "z": 160,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o35",
+     "stop": 4,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 240,
+     "y": 40,
+     "z": 160,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o35",
+     "stop": 4,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 272,
+     "y": 0,
+     "z": 160,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o35",
+     "stop": 4,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 272,
+     "y": 40,
+     "z": 160,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o35",
+     "stop": 4,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 300,
+     "y": 0,
+     "z": 60,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o09",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 300,
+     "y": 25,
+     "z": 60,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o09",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 300,
+     "y": 50,
+     "z": 60,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o35",
+     "stop": 4,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 300,
+     "y": 80,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o35",
+     "stop": 4,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 420,
+     "y": 80,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o35",
+     "stop": 4,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 304,
+     "y": 195,
+     "z": 50,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o35",
+     "stop": 4,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 304,
+     "y": 220,
+     "z": 50,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o35",
+     "stop": 4,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 340,
+     "y": 105,
+     "z": 0,
      "l": 60,
      "w": 80,
      "h": 60,
-     "order": "o28",
-     "stop": 1,
+     "order": "o27",
+     "stop": 3,
      "fragile": false,
      "weight": 20.0,
      "sku": "carton-l"
+    },
+    {
+     "x": 400,
+     "y": 105,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 460,
+     "y": 105,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 340,
+     "y": 105,
+     "z": 60,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 340,
+     "y": 105,
+     "z": 160,
+     "l": 60,
+     "w": 40,
+     "h": 40,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 340,
+     "y": 145,
+     "z": 160,
+     "l": 60,
+     "w": 40,
+     "h": 40,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 340,
+     "y": 105,
+     "z": 200,
+     "l": 60,
+     "w": 40,
+     "h": 40,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 340,
+     "y": 145,
+     "z": 200,
+     "l": 60,
+     "w": 40,
+     "h": 40,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 400,
+     "y": 105,
+     "z": 60,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o27",
+     "stop": 3,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 400,
+     "y": 105,
+     "z": 100,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o25",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 420,
+     "y": 0,
+     "z": 60,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o25",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 420,
+     "y": 0,
+     "z": 160,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o25",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 424,
+     "y": 185,
+     "z": 50,
+     "l": 80,
+     "w": 60,
+     "h": 100,
+     "order": "o13",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 424,
+     "y": 185,
+     "z": 150,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o25",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 450,
+     "y": 105,
+     "z": 60,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o13",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 450,
+     "y": 105,
+     "z": 160,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o25",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 480,
+     "y": 0,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o13",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 540,
+     "y": 0,
+     "z": 0,
+     "l": 60,
+     "w": 80,
+     "h": 100,
+     "order": "o13",
+     "stop": 2,
+     "fragile": false,
+     "weight": 70.0,
+     "sku": "half-pallet"
+    },
+    {
+     "x": 480,
+     "y": 0,
+     "z": 100,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o25",
+     "stop": 2,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 520,
+     "y": 105,
+     "z": 0,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o40",
+     "stop": 1,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 520,
+     "y": 105,
+     "z": 90,
+     "l": 70,
+     "w": 70,
+     "h": 90,
+     "order": "o40",
+     "stop": 1,
+     "fragile": false,
+     "weight": 35.0,
+     "sku": "appliance"
+    },
+    {
+     "x": 530,
+     "y": 0,
+     "z": 100,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o40",
+     "stop": 1,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 540,
+     "y": 175,
+     "z": 0,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o40",
+     "stop": 1,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
     }
    ]
   },
@@ -2683,364 +2445,576 @@
     "max_shift_h": 9
    },
    "unit": "kWh",
-   "utilization": 0.6095864661654136,
-   "weight": 1148.0,
-   "front_axle": 253.67105263157885,
-   "rear_axle": 894.3289473684212,
+   "utilization": 0.5272932330827068,
+   "weight": 1020.0,
+   "front_axle": 178.0526315789475,
+   "rear_axle": 841.9473684210525,
    "route": {
     "stops": [
      "C11",
+     "C08",
+     "C12",
      "C03",
-     "C04"
+     "C09",
+     "C04",
+     "C05"
     ],
-    "km": 60.97296643800932,
-    "drive_h": 1.9054052011877913,
-    "work_h": 0.8694444444444445,
-    "energy": 17.035110373876098,
-    "cost": 898.1337358945722
+    "km": 123.5676667583678,
+    "drive_h": 3.861489586198994,
+    "work_h": 1.7805555555555557,
+    "energy": 30.76152670532417,
+    "cost": 1779.6496059025276
    },
    "boxes": [
     {
      "x": 0,
      "y": 0,
      "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 70,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 140,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 210,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 280,
-     "y": 0,
-     "z": 0,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 0,
-     "y": 70,
-     "z": 0,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 60,
-     "y": 70,
-     "z": 0,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 120,
-     "y": 70,
-     "z": 0,
-     "l": 60,
-     "w": 80,
-     "h": 100,
-     "order": "o39",
-     "stop": 3,
-     "fragile": false,
-     "weight": 70.0,
-     "sku": "half-pallet"
-    },
-    {
-     "x": 0,
-     "y": 150,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o39",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 60,
-     "y": 150,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o39",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 120,
-     "y": 150,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o39",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 180,
-     "y": 150,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o39",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 240,
-     "y": 150,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o39",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 300,
-     "y": 150,
-     "z": 0,
-     "l": 60,
-     "w": 50,
-     "h": 50,
-     "order": "o39",
-     "stop": 3,
-     "fragile": true,
-     "weight": 18.0,
-     "sku": "glassware"
-    },
-    {
-     "x": 0,
-     "y": 0,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 70,
-     "y": 0,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 140,
-     "y": 0,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 210,
-     "y": 0,
-     "z": 90,
-     "l": 70,
-     "w": 70,
-     "h": 90,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 35.0,
-     "sku": "appliance"
-    },
-    {
-     "x": 0,
-     "y": 70,
-     "z": 100,
-     "l": 60,
-     "w": 80,
+     "l": 40,
+     "w": 40,
      "h": 60,
-     "order": "o01",
-     "stop": 2,
+     "order": "o30",
+     "stop": 7,
      "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
+     "weight": 12.0,
+     "sku": "carton-m"
     },
     {
-     "x": 60,
-     "y": 70,
-     "z": 100,
-     "l": 60,
-     "w": 80,
-     "h": 60,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 120,
-     "y": 70,
-     "z": 100,
-     "l": 60,
-     "w": 80,
-     "h": 60,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 20.0,
-     "sku": "carton-l"
-    },
-    {
-     "x": 180,
-     "y": 70,
-     "z": 0,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 180,
-     "y": 70,
-     "z": 95,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 240,
-     "y": 70,
-     "z": 0,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 240,
-     "y": 70,
-     "z": 95,
-     "l": 60,
-     "w": 60,
-     "h": 95,
-     "order": "o01",
-     "stop": 2,
-     "fragile": false,
-     "weight": 90.0,
-     "sku": "drum"
-    },
-    {
-     "x": 280,
+     "x": 0,
      "y": 0,
-     "z": 90,
-     "l": 60,
+     "z": 60,
+     "l": 40,
+     "w": 40,
+     "h": 60,
+     "order": "o30",
+     "stop": 7,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 120,
+     "l": 40,
+     "w": 40,
+     "h": 60,
+     "order": "o30",
+     "stop": 7,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 0,
+     "y": 40,
+     "z": 0,
+     "l": 40,
      "w": 60,
+     "h": 40,
+     "order": "o31",
+     "stop": 7,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 0,
+     "y": 100,
+     "z": 0,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o31",
+     "stop": 7,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "z": 0,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o18",
+     "stop": 6,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "z": 32,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o18",
+     "stop": 6,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "z": 64,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o18",
+     "stop": 6,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "z": 96,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o18",
+     "stop": 6,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 160,
+     "z": 128,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o18",
+     "stop": 6,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 40,
+     "z": 40,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o11",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 80,
+     "z": 40,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o11",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 120,
+     "z": 40,
+     "l": 32,
+     "w": 40,
+     "h": 60,
+     "order": "o11",
+     "stop": 5,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 0,
+     "y": 40,
+     "z": 100,
+     "l": 25,
+     "w": 120,
      "h": 80,
-     "order": "o01",
+     "order": "o11",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 40,
+     "y": 0,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o22",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 40,
+     "y": 25,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o22",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 40,
+     "y": 50,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o22",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 40,
+     "y": 75,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o22",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 40,
+     "y": 100,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o22",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 40,
+     "y": 125,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o24",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 160,
+     "y": 125,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o24",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 280,
+     "y": 125,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o24",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 60,
+     "y": 150,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o11",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 60,
+     "y": 175,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o11",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 160,
+     "y": 0,
+     "z": 0,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o07",
+     "stop": 5,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 160,
+     "y": 60,
+     "z": 0,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o07",
+     "stop": 5,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 180,
+     "y": 150,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o24",
+     "stop": 5,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 180,
+     "y": 175,
+     "z": 0,
+     "l": 120,
+     "w": 25,
+     "h": 80,
+     "order": "o33",
+     "stop": 3,
+     "fragile": true,
+     "weight": 22.0,
+     "sku": "tv"
+    },
+    {
+     "x": 210,
+     "y": 0,
+     "z": 0,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o37",
+     "stop": 4,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 210,
+     "y": 60,
+     "z": 0,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o37",
+     "stop": 4,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 210,
+     "y": 0,
+     "z": 40,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o37",
+     "stop": 4,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 210,
+     "y": 60,
+     "z": 40,
+     "l": 40,
+     "w": 60,
+     "h": 40,
+     "order": "o37",
+     "stop": 4,
+     "fragile": false,
+     "weight": 12.0,
+     "sku": "carton-m"
+    },
+    {
+     "x": 210,
+     "y": 0,
+     "z": 80,
+     "l": 50,
+     "w": 120,
+     "h": 50,
+     "order": "o33",
+     "stop": 3,
+     "fragile": false,
+     "weight": 25.0,
+     "sku": "roll"
+    },
+    {
+     "x": 210,
+     "y": 0,
+     "z": 130,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o28",
+     "stop": 1,
+     "fragile": false,
+     "weight": 20.0,
+     "sku": "carton-l"
+    },
+    {
+     "x": 210,
+     "y": 80,
+     "z": 130,
+     "l": 40,
+     "w": 32,
+     "h": 60,
+     "order": "o02",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 260,
+     "y": 0,
+     "z": 0,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o29",
      "stop": 2,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 260,
+     "y": 60,
+     "z": 0,
+     "l": 60,
+     "w": 60,
+     "h": 95,
+     "order": "o29",
+     "stop": 2,
+     "fragile": false,
+     "weight": 90.0,
+     "sku": "drum"
+    },
+    {
+     "x": 260,
+     "y": 0,
+     "z": 95,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o02",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 260,
+     "y": 40,
+     "z": 95,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o02",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 260,
+     "y": 80,
+     "z": 95,
+     "l": 60,
+     "w": 40,
+     "h": 32,
+     "order": "o02",
+     "stop": 1,
+     "fragile": false,
+     "weight": 15.0,
+     "sku": "crate"
+    },
+    {
+     "x": 260,
+     "y": 80,
+     "z": 127,
+     "l": 60,
+     "w": 50,
+     "h": 50,
+     "order": "o14",
+     "stop": 1,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 270,
+     "y": 0,
+     "z": 127,
+     "l": 60,
+     "w": 80,
+     "h": 60,
+     "order": "o02",
+     "stop": 1,
      "fragile": false,
      "weight": 20.0,
      "sku": "carton-l"
     },
     {
      "x": 300,
-     "y": 70,
+     "y": 150,
      "z": 0,
      "l": 120,
      "w": 50,
@@ -3053,7 +3027,7 @@
     },
     {
      "x": 300,
-     "y": 70,
+     "y": 150,
      "z": 50,
      "l": 120,
      "w": 50,
@@ -3066,7 +3040,7 @@
     },
     {
      "x": 300,
-     "y": 70,
+     "y": 150,
      "z": 100,
      "l": 120,
      "w": 50,
@@ -3076,6 +3050,58 @@
      "fragile": false,
      "weight": 25.0,
      "sku": "roll"
+    },
+    {
+     "x": 320,
+     "y": 0,
+     "z": 0,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o14",
+     "stop": 1,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 320,
+     "y": 60,
+     "z": 0,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o14",
+     "stop": 1,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 370,
+     "y": 0,
+     "z": 0,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o14",
+     "stop": 1,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
+    },
+    {
+     "x": 370,
+     "y": 60,
+     "z": 0,
+     "l": 50,
+     "w": 60,
+     "h": 50,
+     "order": "o14",
+     "stop": 1,
+     "fragile": true,
+     "weight": 18.0,
+     "sku": "glassware"
     }
    ]
   }
@@ -3088,7 +3114,7 @@
    "volume": 4284000,
    "weight": 580.0,
    "boxes": 12,
-   "truck": "evan-3"
+   "truck": null
   },
   {
    "id": "o02",
@@ -3097,7 +3123,7 @@
    "volume": 595200,
    "weight": 80.0,
    "boxes": 5,
-   "truck": "rigid-2"
+   "truck": "evan-3"
   },
   {
    "id": "o03",
@@ -3106,7 +3132,7 @@
    "volume": 3123000,
    "weight": 255.0,
    "boxes": 9,
-   "truck": "rigid-2"
+   "truck": null
   },
   {
    "id": "o04",
@@ -3115,7 +3141,7 @@
    "volume": 3084000,
    "weight": 248.0,
    "boxes": 8,
-   "truck": "rigid-2"
+   "truck": null
   },
   {
    "id": "o05",
@@ -3124,7 +3150,7 @@
    "volume": 2880000,
    "weight": 420.0,
    "boxes": 6,
-   "truck": "rigid-2"
+   "truck": "box-1"
   },
   {
    "id": "o06",
@@ -3142,7 +3168,7 @@
    "volume": 300000,
    "weight": 36.0,
    "boxes": 2,
-   "truck": "rigid-2"
+   "truck": "evan-3"
   },
   {
    "id": "o08",
@@ -3178,7 +3204,7 @@
    "volume": 950400,
    "weight": 111.0,
    "boxes": 6,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o12",
@@ -3187,7 +3213,7 @@
    "volume": 1680000,
    "weight": 180.0,
    "boxes": 6,
-   "truck": null
+   "truck": "rigid-2"
   },
   {
    "id": "o13",
@@ -3196,7 +3222,7 @@
    "volume": 1920000,
    "weight": 280.0,
    "boxes": 4,
-   "truck": "box-1"
+   "truck": "rigid-2"
   },
   {
    "id": "o14",
@@ -3205,7 +3231,7 @@
    "volume": 750000,
    "weight": 90.0,
    "boxes": 5,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o15",
@@ -3223,7 +3249,7 @@
    "volume": 3337200,
    "weight": 498.0,
    "boxes": 11,
-   "truck": "rigid-2"
+   "truck": null
   },
   {
    "id": "o17",
@@ -3232,7 +3258,7 @@
    "volume": 1440000,
    "weight": 200.0,
    "boxes": 7,
-   "truck": null
+   "truck": "rigid-2"
   },
   {
    "id": "o18",
@@ -3241,7 +3267,7 @@
    "volume": 384000,
    "weight": 75.0,
    "boxes": 5,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o19",
@@ -3259,7 +3285,7 @@
    "volume": 2880000,
    "weight": 293.0,
    "boxes": 16,
-   "truck": "box-1"
+   "truck": null
   },
   {
    "id": "o21",
@@ -3268,7 +3294,7 @@
    "volume": 2880000,
    "weight": 420.0,
    "boxes": 6,
-   "truck": "rigid-2"
+   "truck": "box-1"
   },
   {
    "id": "o22",
@@ -3277,7 +3303,7 @@
    "volume": 1200000,
    "weight": 110.0,
    "boxes": 5,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o23",
@@ -3295,7 +3321,7 @@
    "volume": 960000,
    "weight": 88.0,
    "boxes": 4,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o25",
@@ -3304,7 +3330,7 @@
    "volume": 1230000,
    "weight": 160.0,
    "boxes": 6,
-   "truck": null
+   "truck": "rigid-2"
   },
   {
    "id": "o26",
@@ -3322,7 +3348,7 @@
    "volume": 1824000,
    "weight": 190.0,
    "boxes": 9,
-   "truck": "box-1"
+   "truck": "rigid-2"
   },
   {
    "id": "o28",
@@ -3331,7 +3357,7 @@
    "volume": 288000,
    "weight": 20.0,
    "boxes": 1,
-   "truck": "rigid-2"
+   "truck": "evan-3"
   },
   {
    "id": "o29",
@@ -3340,7 +3366,7 @@
    "volume": 684000,
    "weight": 180.0,
    "boxes": 2,
-   "truck": "box-1"
+   "truck": "evan-3"
   },
   {
    "id": "o30",
@@ -3349,7 +3375,7 @@
    "volume": 288000,
    "weight": 36.0,
    "boxes": 3,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o31",
@@ -3358,7 +3384,7 @@
    "volume": 192000,
    "weight": 24.0,
    "boxes": 2,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o32",
@@ -3367,7 +3393,7 @@
    "volume": 2202000,
    "weight": 414.0,
    "boxes": 13,
-   "truck": null
+   "truck": "box-1"
   },
   {
    "id": "o33",
@@ -3376,7 +3402,7 @@
    "volume": 540000,
    "weight": 47.0,
    "boxes": 2,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o34",
@@ -3385,7 +3411,7 @@
    "volume": 1740000,
    "weight": 246.0,
    "boxes": 5,
-   "truck": "box-1"
+   "truck": "rigid-2"
   },
   {
    "id": "o35",
@@ -3394,7 +3420,7 @@
    "volume": 1507200,
    "weight": 170.0,
    "boxes": 9,
-   "truck": null
+   "truck": "rigid-2"
   },
   {
    "id": "o36",
@@ -3403,7 +3429,7 @@
    "volume": 1764000,
    "weight": 140.0,
    "boxes": 4,
-   "truck": "box-1"
+   "truck": "rigid-2"
   },
   {
    "id": "o37",
@@ -3412,7 +3438,7 @@
    "volume": 384000,
    "weight": 48.0,
    "boxes": 4,
-   "truck": null
+   "truck": "evan-3"
   },
   {
    "id": "o38",
@@ -3421,7 +3447,7 @@
    "volume": 3864000,
    "weight": 567.0,
    "boxes": 15,
-   "truck": "rigid-2"
+   "truck": null
   },
   {
    "id": "o39",
@@ -3430,7 +3456,7 @@
    "volume": 4545000,
    "weight": 493.0,
    "boxes": 14,
-   "truck": "evan-3"
+   "truck": null
   },
   {
    "id": "o40",
@@ -3439,7 +3465,7 @@
    "volume": 1566000,
    "weight": 250.0,
    "boxes": 4,
-   "truck": null
+   "truck": "rigid-2"
   },
   {
    "id": "o41",
@@ -3448,7 +3474,7 @@
    "volume": 1584000,
    "weight": 126.0,
    "boxes": 6,
-   "truck": null
+   "truck": "rigid-2"
   },
   {
    "id": "o42",
@@ -3481,222 +3507,446 @@
  "events": [
   {
    "type": "announce",
-   "order": "o39",
-   "stop": "C04",
-   "volume": 4545000,
-   "weight": 493.0,
+   "order": "o31",
+   "stop": "C05",
+   "volume": 192000,
+   "weight": 24.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o39",
-     "cost": 534.49,
-     "reason": "+16.2 km, new stop"
+     "order": "o31",
+     "cost": 646.41,
+     "reason": "+22.2 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o39",
-     "cost": 464.03,
-     "reason": "+16.2 km, new stop"
+     "order": "o31",
+     "cost": 551.61,
+     "reason": "+22.2 km, new stop"
     },
     {
      "truck": "evan-3",
-     "order": "o39",
-     "cost": 254.87,
-     "reason": "+16.2 km, new stop"
+     "order": "o31",
+     "cost": 272.1,
+     "reason": "+22.2 km, new stop"
     }
    ],
    "winner": "evan-3"
   },
   {
    "type": "announce",
-   "order": "o01",
-   "stop": "C03",
-   "volume": 4284000,
-   "weight": 580.0,
+   "order": "o28",
+   "stop": "C11",
+   "volume": 288000,
+   "weight": 20.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o01",
-     "cost": 1041.31,
-     "reason": "+34.2 km, new stop"
+     "order": "o28",
+     "cost": 841.11,
+     "reason": "+29.1 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o01",
-     "cost": 892.28,
-     "reason": "+34.2 km, new stop"
+     "order": "o28",
+     "cost": 716.62,
+     "reason": "+29.1 km, new stop"
     },
     {
      "truck": "evan-3",
-     "order": "o01",
-     "cost": 296.06,
-     "reason": "+19.5 km, new stop"
+     "order": "o28",
+     "cost": 324.19,
+     "reason": "+26.6 km, new stop"
     }
    ],
    "winner": "evan-3"
   },
   {
    "type": "announce",
-   "order": "o38",
-   "stop": "C12",
-   "volume": 3864000,
-   "weight": 567.0,
+   "order": "o30",
+   "stop": "C05",
+   "volume": 288000,
+   "weight": 36.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o38",
-     "cost": 883.18,
-     "reason": "+28.2 km, new stop"
+     "order": "o30",
+     "cost": 650.19,
+     "reason": "+22.2 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o38",
-     "cost": 760.35,
-     "reason": "+28.2 km, new stop"
+     "order": "o30",
+     "cost": 555.35,
+     "reason": "+22.2 km, new stop"
     },
     {
      "truck": "evan-3",
-     "order": "o38",
-     "cost": null,
-     "reason": "over payload"
+     "order": "o30",
+     "cost": 10.75,
+     "reason": "+0.0 km"
     }
    ],
-   "winner": "rigid-2"
+   "winner": "evan-3"
   },
   {
    "type": "announce",
-   "order": "o44",
-   "stop": "C01",
-   "volume": 3400800,
-   "weight": 315.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o44",
-     "cost": 380.81,
-     "reason": "+10.5 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o44",
-     "cost": 161.0,
-     "reason": "+2.8 km, new stop"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o44",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "rigid-2"
-  },
-  {
-   "type": "announce",
-   "order": "o16",
-   "stop": "C03",
-   "volume": 3337200,
-   "weight": 498.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o16",
-     "cost": 1034.61,
-     "reason": "+34.2 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o16",
-     "cost": 299.78,
-     "reason": "+8.0 km, new stop"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o16",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "rigid-2"
-  },
-  {
-   "type": "announce",
-   "order": "o03",
-   "stop": "C07",
-   "volume": 3123000,
-   "weight": 255.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o03",
-     "cost": 809.21,
-     "reason": "+26.4 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o03",
-     "cost": 176.99,
-     "reason": "+3.4 km, new stop"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o03",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "rigid-2"
-  },
-  {
-   "type": "announce",
-   "order": "o04",
-   "stop": "C04",
-   "volume": 3084000,
-   "weight": 248.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o04",
-     "cost": 509.09,
-     "reason": "+16.2 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o04",
-     "cost": 91.73,
-     "reason": "+0.6 km, new stop"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o04",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "rigid-2"
-  },
-  {
-   "type": "announce",
-   "order": "o05",
+   "order": "o07",
    "stop": "C09",
-   "volume": 2880000,
-   "weight": 420.0,
+   "volume": 300000,
+   "weight": 36.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o05",
-     "cost": 2080.79,
+     "order": "o07",
+     "cost": 2034.85,
      "reason": "+72.6 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o05",
-     "cost": 1216.58,
-     "reason": "+45.9 km, new stop"
+     "order": "o07",
+     "cost": 1724.23,
+     "reason": "+72.6 km, new stop"
     },
     {
      "truck": "evan-3",
-     "order": "o05",
+     "order": "o07",
+     "cost": 654.93,
+     "reason": "+57.7 km, new stop"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o18",
+   "stop": "C04",
+   "volume": 384000,
+   "weight": 75.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o18",
+     "cost": 495.45,
+     "reason": "+16.2 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o18",
+     "cost": 425.92,
+     "reason": "+16.2 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o18",
+     "cost": 63.66,
+     "reason": "+0.6 km, new stop"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o37",
+   "stop": "C03",
+   "volume": 384000,
+   "weight": 48.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o37",
+     "cost": 992.6,
+     "reason": "+34.2 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o37",
+     "cost": 846.08,
+     "reason": "+34.2 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o37",
+     "cost": 156.41,
+     "reason": "+9.2 km, new stop"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o33",
+   "stop": "C12",
+   "volume": 540000,
+   "weight": 47.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o33",
+     "cost": 821.17,
+     "reason": "+28.2 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o33",
+     "cost": 700.37,
+     "reason": "+28.2 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o33",
+     "cost": 126.34,
+     "reason": "+7.2 km, new stop"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o02",
+   "stop": "C11",
+   "volume": 595200,
+   "weight": 80.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o02",
+     "cost": 857.01,
+     "reason": "+29.1 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o02",
+     "cost": 732.27,
+     "reason": "+29.1 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o02",
+     "cost": 18.34,
+     "reason": "+0.0 km"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o29",
+   "stop": "C08",
+   "volume": 684000,
+   "weight": 180.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o29",
+     "cost": 566.81,
+     "reason": "+18.8 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o29",
+     "cost": 485.88,
+     "reason": "+18.8 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o29",
+     "cost": 52.64,
+     "reason": "+0.0 km, new stop"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o14",
+   "stop": "C11",
+   "volume": 750000,
+   "weight": 90.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o14",
+     "cost": 857.35,
+     "reason": "+29.1 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o14",
+     "cost": 732.57,
+     "reason": "+29.1 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o14",
+     "cost": 18.46,
+     "reason": "+0.0 km"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o08",
+   "stop": "C11",
+   "volume": 900000,
+   "weight": 75.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o08",
+     "cost": 849.9,
+     "reason": "+29.1 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o08",
+     "cost": 725.18,
+     "reason": "+29.1 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o08",
+     "cost": 11.33,
+     "reason": "+0.0 km"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o11",
+   "stop": "C09",
+   "volume": 950400,
+   "weight": 111.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o11",
+     "cost": 2055.0,
+     "reason": "+72.6 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o11",
+     "cost": 1743.63,
+     "reason": "+72.6 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o11",
+     "cost": 27.44,
+     "reason": "+0.0 km"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o24",
+   "stop": "C09",
+   "volume": 960000,
+   "weight": 88.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o24",
+     "cost": 2046.13,
+     "reason": "+72.6 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o24",
+     "cost": 1735.0,
+     "reason": "+72.6 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o24",
+     "cost": 19.13,
+     "reason": "+0.0 km"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o22",
+   "stop": "C09",
+   "volume": 1200000,
+   "weight": 110.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o22",
+     "cost": 2051.44,
+     "reason": "+72.6 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o22",
+     "cost": 1740.09,
+     "reason": "+72.6 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o22",
+     "cost": 23.91,
+     "reason": "+0.0 km"
+    }
+   ],
+   "winner": "evan-3"
+  },
+  {
+   "type": "announce",
+   "order": "o25",
+   "stop": "C08",
+   "volume": 1230000,
+   "weight": 160.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o25",
+     "cost": 580.27,
+     "reason": "+18.8 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o25",
+     "cost": 499.39,
+     "reason": "+18.8 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o25",
+     "cost": null,
+     "reason": "does not fit"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o17",
+   "stop": "C01",
+   "volume": 1440000,
+   "weight": 200.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o17",
+     "cost": 348.17,
+     "reason": "+10.5 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o17",
+     "cost": 229.84,
+     "reason": "+7.3 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o17",
      "cost": null,
      "reason": "over payload"
     }
@@ -3705,54 +3955,138 @@
   },
   {
    "type": "announce",
-   "order": "o20",
-   "stop": "C06",
-   "volume": 2880000,
-   "weight": 293.0,
+   "order": "o35",
+   "stop": "C02",
+   "volume": 1507200,
+   "weight": 170.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o20",
-     "cost": 807.85,
-     "reason": "+26.0 km, new stop"
+     "order": "o35",
+     "cost": 391.44,
+     "reason": "+11.9 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o20",
-     "cost": null,
-     "reason": "does not fit"
+     "order": "o35",
+     "cost": 79.17,
+     "reason": "+0.5 km, new stop"
     },
     {
      "truck": "evan-3",
-     "order": "o20",
+     "order": "o35",
+     "cost": null,
+     "reason": "does not fit"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o40",
+   "stop": "C11",
+   "volume": 1566000,
+   "weight": 250.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o40",
+     "cost": 859.23,
+     "reason": "+29.1 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o40",
+     "cost": 462.31,
+     "reason": "+17.0 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o40",
      "cost": null,
      "reason": "over payload"
     }
    ],
-   "winner": "box-1"
+   "winner": "rigid-2"
   },
   {
    "type": "announce",
-   "order": "o21",
-   "stop": "C12",
-   "volume": 2880000,
-   "weight": 420.0,
+   "order": "o41",
+   "stop": "C01",
+   "volume": 1584000,
+   "weight": 126.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o21",
-     "cost": 774.53,
-     "reason": "+24.8 km, new stop"
+     "order": "o41",
+     "cost": 343.8,
+     "reason": "+10.5 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o21",
-     "cost": 35.75,
+     "order": "o41",
+     "cost": 22.18,
      "reason": "+0.0 km"
     },
     {
      "truck": "evan-3",
-     "order": "o21",
+     "order": "o41",
+     "cost": null,
+     "reason": "does not fit"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o12",
+   "stop": "C10",
+   "volume": 1680000,
+   "weight": 180.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o12",
+     "cost": 731.07,
+     "reason": "+24.6 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o12",
+     "cost": 449.47,
+     "reason": "+15.7 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o12",
+     "cost": null,
+     "reason": "does not fit"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o34",
+   "stop": "C05",
+   "volume": 1740000,
+   "weight": 246.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o34",
+     "cost": 662.49,
+     "reason": "+22.2 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o34",
+     "cost": 346.96,
+     "reason": "+11.8 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o34",
      "cost": null,
      "reason": "over payload"
     }
@@ -3761,26 +4095,110 @@
   },
   {
    "type": "announce",
-   "order": "o23",
+   "order": "o36",
+   "stop": "C01",
+   "volume": 1764000,
+   "weight": 140.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o36",
+     "cost": 337.02,
+     "reason": "+10.5 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o36",
+     "cost": 15.38,
+     "reason": "+0.0 km"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o36",
+     "cost": null,
+     "reason": "does not fit"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o27",
+   "stop": "C03",
+   "volume": 1824000,
+   "weight": 190.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o27",
+     "cost": 1015.54,
+     "reason": "+34.2 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o27",
+     "cost": 503.83,
+     "reason": "+15.1 km, new stop"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o27",
+     "cost": null,
+     "reason": "over payload"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o13",
+   "stop": "C08",
+   "volume": 1920000,
+   "weight": 280.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o13",
+     "cost": 575.92,
+     "reason": "+18.8 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o13",
+     "cost": 28.86,
+     "reason": "+0.0 km"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o13",
+     "cost": null,
+     "reason": "over payload"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o06",
    "stop": "C04",
-   "volume": 2823000,
-   "weight": 230.0,
+   "volume": 2071200,
+   "weight": 200.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o23",
-     "cost": 293.81,
-     "reason": "+8.2 km, new stop"
+     "order": "o06",
+     "cost": 508.19,
+     "reason": "+16.2 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o23",
+     "order": "o06",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o23",
+     "order": "o06",
      "cost": null,
      "reason": "over payload"
     }
@@ -3789,26 +4207,110 @@
   },
   {
    "type": "announce",
-   "order": "o26",
+   "order": "o32",
+   "stop": "C05",
+   "volume": 2202000,
+   "weight": 414.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o32",
+     "cost": 528.53,
+     "reason": "+15.7 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o32",
+     "cost": null,
+     "reason": "does not fit"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o32",
+     "cost": null,
+     "reason": "over payload"
+    }
+   ],
+   "winner": "box-1"
+  },
+  {
+   "type": "announce",
+   "order": "o43",
+   "stop": "C05",
+   "volume": 2205000,
+   "weight": 175.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o43",
+     "cost": 25.77,
+     "reason": "+0.0 km"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o43",
+     "cost": 43.99,
+     "reason": "+0.0 km"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o43",
+     "cost": null,
+     "reason": "does not fit"
+    }
+   ],
+   "winner": "box-1"
+  },
+  {
+   "type": "announce",
+   "order": "o09",
+   "stop": "C01",
+   "volume": 2208000,
+   "weight": 164.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o09",
+     "cost": 63.79,
+     "reason": "+0.0 km, new stop"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o09",
+     "cost": 47.06,
+     "reason": "+0.0 km"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o09",
+     "cost": null,
+     "reason": "does not fit"
+    }
+   ],
+   "winner": "rigid-2"
+  },
+  {
+   "type": "announce",
+   "order": "o19",
    "stop": "C09",
-   "volume": 2802000,
-   "weight": 608.0,
+   "volume": 2400000,
+   "weight": 350.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o26",
-     "cost": 1413.48,
-     "reason": "+45.8 km, new stop"
+     "order": "o19",
+     "cost": 1437.05,
+     "reason": "+48.5 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o26",
+     "order": "o19",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o26",
+     "order": "o19",
      "cost": null,
      "reason": "over payload"
     }
@@ -3817,26 +4319,26 @@
   },
   {
    "type": "announce",
-   "order": "o10",
+   "order": "o42",
    "stop": "C12",
-   "volume": 2628000,
-   "weight": 228.0,
+   "volume": 2400000,
+   "weight": 350.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o10",
-     "cost": 557.34,
+     "order": "o42",
+     "cost": 589.73,
      "reason": "+16.0 km, new stop"
     },
     {
      "truck": "rigid-2",
-     "order": "o10",
+     "order": "o42",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o10",
+     "order": "o42",
      "cost": null,
      "reason": "over payload"
     }
@@ -3873,54 +4375,26 @@
   },
   {
    "type": "announce",
-   "order": "o19",
-   "stop": "C09",
-   "volume": 2400000,
-   "weight": 350.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o19",
-     "cost": 59.96,
-     "reason": "+0.0 km"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o19",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o19",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "box-1"
-  },
-  {
-   "type": "announce",
-   "order": "o42",
+   "order": "o10",
    "stop": "C12",
-   "volume": 2400000,
-   "weight": 350.0,
+   "volume": 2628000,
+   "weight": 228.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o42",
-     "cost": 32.55,
+     "order": "o10",
+     "cost": 51.56,
      "reason": "+0.0 km"
     },
     {
      "truck": "rigid-2",
-     "order": "o42",
+     "order": "o10",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o42",
+     "order": "o10",
      "cost": null,
      "reason": "over payload"
     }
@@ -3929,54 +4403,26 @@
   },
   {
    "type": "announce",
-   "order": "o09",
-   "stop": "C01",
-   "volume": 2208000,
-   "weight": 164.0,
+   "order": "o26",
+   "stop": "C09",
+   "volume": 2802000,
+   "weight": 608.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o09",
-     "cost": 63.88,
-     "reason": "+0.0 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o09",
-     "cost": 55.54,
+     "order": "o26",
+     "cost": 105.25,
      "reason": "+0.0 km"
     },
     {
-     "truck": "evan-3",
-     "order": "o09",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "rigid-2"
-  },
-  {
-   "type": "announce",
-   "order": "o43",
-   "stop": "C05",
-   "volume": 2205000,
-   "weight": 175.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o43",
-     "cost": 109.27,
-     "reason": "+0.9 km, new stop"
-    },
-    {
      "truck": "rigid-2",
-     "order": "o43",
+     "order": "o26",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o43",
+     "order": "o26",
      "cost": null,
      "reason": "over payload"
     }
@@ -3985,54 +4431,26 @@
   },
   {
    "type": "announce",
-   "order": "o32",
-   "stop": "C05",
-   "volume": 2202000,
-   "weight": 414.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o32",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o32",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o32",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o06",
+   "order": "o23",
    "stop": "C04",
-   "volume": 2071200,
-   "weight": 200.0,
+   "volume": 2823000,
+   "weight": 230.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o06",
-     "cost": 31.51,
+     "order": "o23",
+     "cost": 32.07,
      "reason": "+0.0 km"
     },
     {
      "truck": "rigid-2",
-     "order": "o06",
+     "order": "o23",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o06",
+     "order": "o23",
      "cost": null,
      "reason": "over payload"
     }
@@ -4041,110 +4459,26 @@
   },
   {
    "type": "announce",
-   "order": "o13",
-   "stop": "C08",
-   "volume": 1920000,
-   "weight": 280.0,
+   "order": "o05",
+   "stop": "C09",
+   "volume": 2880000,
+   "weight": 420.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o13",
-     "cost": 272.67,
-     "reason": "+6.1 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o13",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o13",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "box-1"
-  },
-  {
-   "type": "announce",
-   "order": "o27",
-   "stop": "C03",
-   "volume": 1824000,
-   "weight": 190.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o27",
-     "cost": 262.81,
-     "reason": "+4.6 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o27",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o27",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "box-1"
-  },
-  {
-   "type": "announce",
-   "order": "o36",
-   "stop": "C01",
-   "volume": 1764000,
-   "weight": 140.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o36",
-     "cost": 80.84,
-     "reason": "+0.0 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o36",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o36",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "box-1"
-  },
-  {
-   "type": "announce",
-   "order": "o34",
-   "stop": "C05",
-   "volume": 1740000,
-   "weight": 246.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o34",
-     "cost": 66.43,
+     "order": "o05",
+     "cost": 71.95,
      "reason": "+0.0 km"
     },
     {
      "truck": "rigid-2",
-     "order": "o34",
-     "cost": 342.21,
-     "reason": "+14.1 km, new stop"
+     "order": "o05",
+     "cost": null,
+     "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o34",
+     "order": "o05",
      "cost": null,
      "reason": "over payload"
     }
@@ -4153,26 +4487,26 @@
   },
   {
    "type": "announce",
-   "order": "o12",
-   "stop": "C10",
-   "volume": 1680000,
-   "weight": 180.0,
+   "order": "o20",
+   "stop": "C06",
+   "volume": 2880000,
+   "weight": 293.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o12",
+     "order": "o20",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "rigid-2",
-     "order": "o12",
+     "order": "o20",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o12",
+     "order": "o20",
      "cost": null,
      "reason": "over payload"
     }
@@ -4181,390 +4515,54 @@
   },
   {
    "type": "announce",
-   "order": "o41",
-   "stop": "C01",
-   "volume": 1584000,
-   "weight": 126.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o41",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o41",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o41",
-     "cost": null,
-     "reason": "does not fit"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o40",
-   "stop": "C11",
-   "volume": 1566000,
-   "weight": 250.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o40",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o40",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o40",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o35",
-   "stop": "C02",
-   "volume": 1507200,
-   "weight": 170.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o35",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o35",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o35",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o17",
-   "stop": "C01",
-   "volume": 1440000,
-   "weight": 200.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o17",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o17",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o17",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o25",
-   "stop": "C08",
-   "volume": 1230000,
-   "weight": 160.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o25",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o25",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o25",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o22",
-   "stop": "C09",
-   "volume": 1200000,
-   "weight": 110.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o22",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o22",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o22",
-     "cost": null,
-     "reason": "does not fit"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o24",
-   "stop": "C09",
-   "volume": 960000,
-   "weight": 88.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o24",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o24",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o24",
-     "cost": null,
-     "reason": "does not fit"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o11",
-   "stop": "C09",
-   "volume": 950400,
-   "weight": 111.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o11",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o11",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o11",
-     "cost": null,
-     "reason": "does not fit"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o08",
-   "stop": "C11",
-   "volume": 900000,
-   "weight": 75.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o08",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o08",
-     "cost": 619.97,
-     "reason": "+19.6 km, new stop"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o08",
-     "cost": 347.2,
-     "reason": "+25.3 km, new stop"
-    }
-   ],
-   "winner": "evan-3"
-  },
-  {
-   "type": "announce",
-   "order": "o14",
-   "stop": "C11",
-   "volume": 750000,
-   "weight": 90.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o14",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o14",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o14",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o29",
-   "stop": "C08",
-   "volume": 684000,
-   "weight": 180.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o29",
-     "cost": 10.84,
-     "reason": "+0.0 km"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o29",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o29",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "box-1"
-  },
-  {
-   "type": "announce",
-   "order": "o02",
-   "stop": "C11",
-   "volume": 595200,
-   "weight": 80.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o02",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o02",
-     "cost": 627.06,
-     "reason": "+19.6 km, new stop"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o02",
-     "cost": null,
-     "reason": "over payload"
-    }
-   ],
-   "winner": "rigid-2"
-  },
-  {
-   "type": "announce",
-   "order": "o33",
+   "order": "o21",
    "stop": "C12",
-   "volume": 540000,
-   "weight": 47.0,
+   "volume": 2880000,
+   "weight": 420.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o33",
-     "cost": null,
-     "reason": "does not fit"
+     "order": "o21",
+     "cost": 39.05,
+     "reason": "+0.0 km"
     },
     {
      "truck": "rigid-2",
-     "order": "o33",
+     "order": "o21",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o33",
+     "order": "o21",
      "cost": null,
-     "reason": "does not fit"
+     "reason": "over payload"
     }
    ],
-   "winner": null
+   "winner": "box-1"
   },
   {
    "type": "announce",
-   "order": "o18",
+   "order": "o04",
    "stop": "C04",
-   "volume": 384000,
-   "weight": 75.0,
+   "volume": 3084000,
+   "weight": 248.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o18",
+     "order": "o04",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "rigid-2",
-     "order": "o18",
+     "order": "o04",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o18",
+     "order": "o04",
      "cost": null,
      "reason": "over payload"
     }
@@ -4573,243 +4571,175 @@
   },
   {
    "type": "announce",
-   "order": "o37",
+   "order": "o03",
+   "stop": "C07",
+   "volume": 3123000,
+   "weight": 255.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o03",
+     "cost": null,
+     "reason": "does not fit"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o03",
+     "cost": null,
+     "reason": "does not fit"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o03",
+     "cost": null,
+     "reason": "over payload"
+    }
+   ],
+   "winner": null
+  },
+  {
+   "type": "announce",
+   "order": "o16",
    "stop": "C03",
-   "volume": 384000,
-   "weight": 48.0,
+   "volume": 3337200,
+   "weight": 498.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o37",
+     "order": "o16",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "rigid-2",
-     "order": "o37",
+     "order": "o16",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o37",
+     "order": "o16",
      "cost": null,
-     "reason": "does not fit"
+     "reason": "over payload"
     }
    ],
    "winner": null
   },
   {
    "type": "announce",
-   "order": "o07",
-   "stop": "C09",
-   "volume": 300000,
-   "weight": 36.0,
+   "order": "o44",
+   "stop": "C01",
+   "volume": 3400800,
+   "weight": 315.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o07",
+     "order": "o44",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "rigid-2",
-     "order": "o07",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o07",
-     "cost": null,
-     "reason": "does not fit"
-    }
-   ],
-   "winner": null
-  },
-  {
-   "type": "announce",
-   "order": "o28",
-   "stop": "C11",
-   "volume": 288000,
-   "weight": 20.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o28",
-     "cost": 655.03,
-     "reason": "+17.0 km, new stop"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o28",
-     "cost": 4.06,
+     "order": "o44",
+     "cost": 92.6,
      "reason": "+0.0 km"
     },
     {
      "truck": "evan-3",
-     "order": "o28",
+     "order": "o44",
      "cost": null,
-     "reason": "does not fit"
+     "reason": "over payload"
     }
    ],
    "winner": "rigid-2"
   },
   {
    "type": "announce",
-   "order": "o30",
-   "stop": "C05",
-   "volume": 288000,
-   "weight": 36.0,
+   "order": "o38",
+   "stop": "C12",
+   "volume": 3864000,
+   "weight": 567.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o30",
+     "order": "o38",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "rigid-2",
-     "order": "o30",
+     "order": "o38",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o30",
+     "order": "o38",
      "cost": null,
-     "reason": "does not fit"
+     "reason": "over payload"
     }
    ],
    "winner": null
   },
   {
    "type": "announce",
-   "order": "o31",
-   "stop": "C05",
-   "volume": 192000,
-   "weight": 24.0,
+   "order": "o01",
+   "stop": "C03",
+   "volume": 4284000,
+   "weight": 580.0,
    "bids": [
     {
      "truck": "box-1",
-     "order": "o31",
+     "order": "o01",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "rigid-2",
-     "order": "o31",
+     "order": "o01",
      "cost": null,
      "reason": "does not fit"
     },
     {
      "truck": "evan-3",
-     "order": "o31",
+     "order": "o01",
+     "cost": null,
+     "reason": "over payload"
+    }
+   ],
+   "winner": null
+  },
+  {
+   "type": "announce",
+   "order": "o39",
+   "stop": "C04",
+   "volume": 4545000,
+   "weight": 493.0,
+   "bids": [
+    {
+     "truck": "box-1",
+     "order": "o39",
      "cost": null,
      "reason": "does not fit"
+    },
+    {
+     "truck": "rigid-2",
+     "order": "o39",
+     "cost": null,
+     "reason": "does not fit"
+    },
+    {
+     "truck": "evan-3",
+     "order": "o39",
+     "cost": null,
+     "reason": "over payload"
     }
    ],
    "winner": null
   },
   {
    "type": "swap",
-   "order": "o32",
-   "stop": "C05",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o12",
-   "stop": "C10",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o41",
-   "stop": "C01",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o40",
-   "stop": "C11",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o35",
-   "stop": "C02",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o17",
-   "stop": "C01",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o25",
-   "stop": "C08",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o22",
-   "stop": "C09",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o24",
-   "stop": "C09",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o11",
-   "stop": "C09",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o14",
-   "stop": "C11",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o33",
-   "stop": "C12",
-   "taker": null,
-   "gives_up": null,
-   "to": null
-  },
-  {
-   "type": "swap",
-   "order": "o18",
+   "order": "o39",
    "stop": "C04",
    "taker": null,
    "gives_up": null,
@@ -4817,52 +4747,48 @@
   },
   {
    "type": "swap",
-   "order": "o37",
+   "order": "o01",
    "stop": "C03",
    "taker": null,
    "gives_up": null,
    "to": null
   },
   {
-   "type": "retry",
-   "order": "o07",
-   "stop": "C09",
-   "volume": 300000,
-   "weight": 36.0,
-   "bids": [
-    {
-     "truck": "box-1",
-     "order": "o07",
-     "cost": null,
-     "reason": "does not fit"
-    },
-    {
-     "truck": "rigid-2",
-     "order": "o07",
-     "cost": 12.16,
-     "reason": "+0.0 km"
-    },
-    {
-     "truck": "evan-3",
-     "order": "o07",
-     "cost": null,
-     "reason": "does not fit"
-    }
-   ],
-   "winner": "rigid-2"
-  },
-  {
    "type": "swap",
-   "order": "o30",
-   "stop": "C05",
+   "order": "o38",
+   "stop": "C12",
    "taker": null,
    "gives_up": null,
    "to": null
   },
   {
    "type": "swap",
-   "order": "o31",
-   "stop": "C05",
+   "order": "o16",
+   "stop": "C03",
+   "taker": null,
+   "gives_up": null,
+   "to": null
+  },
+  {
+   "type": "swap",
+   "order": "o03",
+   "stop": "C07",
+   "taker": null,
+   "gives_up": null,
+   "to": null
+  },
+  {
+   "type": "swap",
+   "order": "o04",
+   "stop": "C04",
+   "taker": null,
+   "gives_up": null,
+   "to": null
+  },
+  {
+   "type": "swap",
+   "order": "o20",
+   "stop": "C06",
    "taker": null,
    "gives_up": null,
    "to": null
@@ -4870,45 +4796,46 @@
  ],
  "compare": {
   "greedy": {
-   "orders": 25,
-   "volume": 0.5339691570162012,
-   "weight": 0.583708596017212,
-   "km": 293.6032153293558,
-   "hours": 14.261065472359272,
-   "diesel_l": 35.62629757547022,
-   "electric_kwh": 28.224457235647186,
-   "cost": 7181.579231860844,
-   "packings": 5,
-   "seconds": 4.0
+   "orders": 26,
+   "volume": 0.641934039911052,
+   "weight": 0.6751726208345842,
+   "km": 221.40315264250276,
+   "hours": 12.174469734402583,
+   "diesel_l": 38.70438182110634,
+   "electric_kwh": 8.890675253380097,
+   "cost": 6711.108664182991,
+   "packings": 6,
+   "seconds": 5.8
   },
   "greedy+retry": {
-   "orders": 33,
-   "volume": 0.82487654142721,
-   "weight": 0.8429900930651456,
-   "km": 326.73684892696986,
-   "hours": 17.03664400042856,
-   "diesel_l": 44.46954038791619,
-   "electric_kwh": 29.54104683857736,
-   "cost": 8704.851277858357,
-   "packings": 44,
-   "seconds": 117.9
+   "orders": 34,
+   "volume": 0.7279362924885205,
+   "weight": 0.7684379065345742,
+   "km": 275.5381383421895,
+   "hours": 15.158475288473749,
+   "diesel_l": 54.207867941155726,
+   "electric_kwh": 8.890675253380097,
+   "cost": 8883.430775745326,
+   "packings": 37,
+   "seconds": 136.5
   },
   "contract-net": {
-   "orders": 28,
-   "volume": 0.7971525110462934,
-   "weight": 0.7869508656059242,
-   "km": 277.08878376569083,
-   "hours": 15.221099259967225,
-   "diesel_l": 47.61016271812704,
-   "electric_kwh": 17.035110373876098,
-   "cost": 8389.831109546007,
-   "packings": 182,
-   "seconds": 286.0
+   "orders": 37,
+   "volume": 0.6977647500505386,
+   "weight": 0.7063944761332933,
+   "km": 306.30957560107396,
+   "hours": 15.999300903749113,
+   "diesel_l": 39.43730400270031,
+   "electric_kwh": 30.76152670532417,
+   "cost": 7997.195514649597,
+   "packings": 177,
+   "seconds": 66.7
   }
  },
  "config": {
   "company": "Demo distributor (synthetic data)",
   "currency": "INR",
+  "objective": "orders",
   "note": "Illustrative numbers in the range of Indian city distribution in 2026, not any company's real data.",
   "costs": {
    "diesel_per_l": 92.0,
