@@ -27,6 +27,9 @@ and the multi-agent layer against two greedy baselines.
 
 ## How it works
 
+![loadwise pipeline drawn as a circuit board: Config → Order pool → Dispatcher → Truck agents → Router → Packer → Checker](docs/pipeline.svg)
+
+
 ```mermaid
 flowchart LR
     CFG[Company config<br/>fleet, stops, box shapes, costs] --> O
