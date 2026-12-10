@@ -27,7 +27,7 @@ and the multi-agent layer against two greedy baselines.
 
 ## How it works
 
-![loadwise pipeline drawn as a circuit board: Config → Order pool → Dispatcher → Truck agents → Router → Packer → Checker](docs/pipeline.svg)
+![loadwise pipeline drawn as an engineering drawing: Config → Order pool → Dispatcher → Truck agents → Router → Packer → Checker](docs/pipeline.svg)
 
 
 ```mermaid
