@@ -26,6 +26,7 @@ export default function Inputs({ data, onClose, onPlanned }) {
   const [busy, setBusy] = useState(false);
   const [elapsed, setElapsed] = useState(0);
   const [error, setError] = useState(null);
+  const [inBrowser, setInBrowser] = useState(false);
 
   useEffect(() => {
     if (!busy) return;
@@ -74,19 +75,19 @@ export default function Inputs({ data, onClose, onPlanned }) {
     e.preventDefault();
     setBusy(true);
     setError(null);
+    const req = { config: cfg, seed: Number(seed), fill: Number(fill) / 100 };
     try {
-      const r = await fetch("/api/plan", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ config: cfg, seed: Number(seed), fill: Number(fill) / 100 }),
-      });
-      const body = await r.json().catch(() => ({}));
-      if (!r.ok) throw new Error(body.error || `planner answered HTTP ${r.status}`);
-      onPlanned(body);
+      let plan;
+      try {
+        plan = await planOnServer(req);
+      } catch (err) {
+        if (!err.noServer) throw err;
+        setInBrowser(true); // the static demo has no server: run the same Python here
+        plan = await planInBrowser(req);
+      }
+      onPlanned(plan);
     } catch (err) {
-      setError(err instanceof TypeError || /JSON|HTTP 40[45]|HTTP 50/.test(err.message)
-        ? "Re-plan needs the planner, which this online demo does not run. Clone the repo and start: python -m loadwise.server"
-        : err.message);
+      setError(err.message);
     } finally {
       setBusy(false);
     }
@@ -218,9 +219,38 @@ export default function Inputs({ data, onClose, onPlanned }) {
             {busy ? `Planning ${trucks} trucks… ${elapsed} s` : "Re-plan"}
           </button>
           {trucks === 0 && <span className="hint">Add at least one truck.</span>}
-          {busy && <span className="hint">Every bid is a real packing, so a day takes a few minutes.</span>}
+          {busy && <span className="hint">{inBrowser
+            ? "Running the Python planner in your browser. The first run downloads it (about 10 MB); every bid is a real packing, so a day takes a few minutes."
+            : "Every bid is a real packing, so a day takes a few minutes."}</span>}
         </footer>
       </form>
     </aside>
   );
+}
+
+async function planOnServer(req) {
+  let r;
+  try {
+    r = await fetch("/api/plan", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(req),
+    });
+  } catch {
+    throw Object.assign(new Error("no server"), { noServer: true });
+  }
+  const body = await r.json().catch(() => null);
+  if (!body) throw Object.assign(new Error("no server"), { noServer: true }); // e.g. GitHub Pages answers 405 HTML
+  if (!r.ok) throw new Error(body.error || `planner answered HTTP ${r.status}`);
+  return body;
+}
+
+let worker;
+function planInBrowser(req) {
+  worker ??= new Worker(`${import.meta.env.BASE_URL}plan-worker.js`);
+  return new Promise((resolve, reject) => {
+    worker.onmessage = ({ data }) => (data.ok ? resolve(data.plan) : reject(new Error(data.error)));
+    worker.onerror = (e) => reject(new Error(e.message || "the in-browser planner failed to start"));
+    worker.postMessage(req);
+  });
 }

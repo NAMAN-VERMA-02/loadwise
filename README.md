@@ -177,7 +177,8 @@ python -m loadwise.server
 ```
 
 Then open http://127.0.0.1:8765. Without the server the viewer still replays
-the last exported plan (`python scripts/export_scenario.py`); only Re-plan needs it.
+the last exported plan (`python scripts/export_scenario.py`), and Re-plan runs the same
+Python in the browser with Pyodide (that is how the live demo plans); the local server is faster.
 The demo company and its orders are synthetic, and the viewer says so.
 
 ## Running it
