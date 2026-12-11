@@ -84,8 +84,8 @@ export default function Inputs({ data, onClose, onPlanned }) {
       if (!r.ok) throw new Error(body.error || `planner answered HTTP ${r.status}`);
       onPlanned(body);
     } catch (err) {
-      setError(err instanceof TypeError || /JSON|HTTP 404|HTTP 50/.test(err.message)
-        ? "The local planner is not running. Start it with: python -m loadwise.server"
+      setError(err instanceof TypeError || /JSON|HTTP 40[45]|HTTP 50/.test(err.message)
+        ? "Re-plan needs the planner, which this online demo does not run. Clone the repo and start: python -m loadwise.server"
         : err.message);
     } finally {
       setBusy(false);
