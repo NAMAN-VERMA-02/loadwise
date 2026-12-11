@@ -6,12 +6,13 @@
 GET  /api/config  the starting config
 POST /api/plan    {"config": {...}, "seed": 1, "fill": 0.85} -> plan JSON
 Anything else is served from viewer/dist (run `npm run build` in viewer/).
-Binds to 127.0.0.1 only. One plan at a time: a second request waits.
+Binds to 127.0.0.1 unless --host/HOST says otherwise (the hosted demo uses 0.0.0.0). One plan at a time: a second request waits.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -68,13 +69,14 @@ class Handler(SimpleHTTPRequestHandler):
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=str(DEMO_CONFIG))
-    ap.add_argument("--port", type=int, default=8765)
+    ap.add_argument("--host", default=os.environ.get("HOST", "127.0.0.1"))
+    ap.add_argument("--port", type=int, default=int(os.environ.get("PORT", 8765)))
     args = ap.parse_args()
     Handler.start_config = json.loads(Path(args.config).read_text())
     load_config(Handler.start_config)  # fail at start, not on the first request
     handler = partial(Handler, directory=str(ROOT / "viewer" / "dist"))
-    server = ThreadingHTTPServer(("127.0.0.1", args.port), handler)
-    print(f"loadwise planner on http://127.0.0.1:{args.port}")
+    server = ThreadingHTTPServer((args.host, args.port), handler)
+    print(f"loadwise planner on http://{args.host}:{args.port}")
     server.serve_forever()
 
 
