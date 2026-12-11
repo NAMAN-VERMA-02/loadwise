@@ -1,6 +1,7 @@
 # loadwise
 
 [![tests](https://github.com/NAMAN-VERMA-02/loadwise/actions/workflows/tests.yml/badge.svg)](https://github.com/NAMAN-VERMA-02/loadwise/actions/workflows/tests.yml)
+[![live demo](https://img.shields.io/badge/live%20demo-open-2ea44f)](https://naman-verma-02.github.io/loadwise/)
 
 Multi-truck 3D load planning. Each truck is an agent that packs its own cargo
 space, plans its own route, and bids for customer orders against the other
